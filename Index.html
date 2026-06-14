@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grammaire TOEFL — 150+ Exercices</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0c1824;--navy:#152242;--blue:#1d6fdc;--blue-l:#e8f0fe;--blue-m:#bfdbfe;
+  --teal:#0d7377;--teal-l:#e0f7f7;--purple:#5b21b6;--purple-l:#ede9fe;
+  --amber:#b45309;--amber-l:#fffbeb;--green:#15803d;--green-l:#f0fdf4;
+  --red:#b91c1c;--red-l:#fff1f2;--gold:#c8922a;--gold-l:#f4d98a;
+  --ivory:#f8f3e8;--border:#e2e8f0;--gray:#64748b;--text:#1e293b;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'DM Sans',sans-serif;background:var(--ivory);color:var(--text);min-height:100vh;}
+
+.hdr{background:var(--ink);padding:28px 20px;text-align:center;position:relative;overflow:hidden;}
+.hdr::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 25% 50%,rgba(29,111,220,.2),transparent 55%),radial-gradient(ellipse at 75% 20%,rgba(200,146,42,.1),transparent 50%);}
+.hdr h1{font-family:'Playfair Display',serif;font-size:clamp(20px,5vw,36px);color:white;font-weight:900;position:relative;margin-bottom:4px;}
+.hdr h1 em{font-style:italic;color:var(--gold-l);font-weight:400;}
+.hdr p{color:rgba(255,255,255,.35);font-size:12px;position:relative;margin-bottom:16px;}
+.pills{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;position:relative;}
+.pill{background:rgba(255,255,255,.07);border:1px solid rgba(200,146,42,.2);border-radius:100px;padding:4px 12px;color:rgba(255,255,255,.5);font-size:11px;display:flex;align-items:center;gap:4px;}
+.pill strong{color:var(--gold-l);font-size:13px;}
+
+.tabs{display:flex;background:white;border-bottom:2px solid var(--border);overflow-x:auto;scrollbar-width:none;}
+.tabs::-webkit-scrollbar{display:none;}
+.tab{padding:11px 14px;font-size:11px;font-weight:500;color:var(--gray);cursor:pointer;border:none;background:none;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-2px;transition:all .2s;}
+.tab.active{color:var(--blue);border-bottom-color:var(--blue);}
+
+.main{max-width:840px;margin:0 auto;padding:20px 14px 60px;}
+.pb{height:4px;background:var(--border);border-radius:100px;margin-bottom:18px;overflow:hidden;}
+.pbf{height:100%;background:linear-gradient(90deg,var(--blue),#60a5fa);border-radius:100px;transition:width .4s;}
+
+.section{display:none;}
+.section.active{display:block;}
+
+.card{background:white;border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,.04);}
+.card-hdr{display:flex;align-items:flex-start;gap:9px;margin-bottom:14px;}
+.badge{font-size:9px;font-weight:700;padding:3px 9px;border-radius:100px;letter-spacing:.4px;text-transform:uppercase;white-space:nowrap;margin-top:2px;}
+.bg{background:var(--blue-l);color:var(--blue);}
+.bt{background:var(--teal-l);color:var(--teal);}
+.bp{background:var(--purple-l);color:var(--purple);}
+.ba{background:var(--amber-l);color:var(--amber);}
+.bgr{background:var(--green-l);color:var(--green);}
+.br{background:var(--red-l);color:var(--red);}
+.card-title{font-family:'Playfair Display',serif;font-size:16px;font-weight:700;color:var(--navy);}
+.card-sub{font-size:11px;color:var(--gray);margin-top:2px;}
+
+.rule{background:var(--blue-l);border:1px solid var(--blue-m);border-radius:8px;padding:12px 14px;margin-bottom:16px;font-size:12.5px;line-height:1.7;color:var(--navy);}
+.rule strong{color:var(--blue);}
+.rtbl{width:100%;border-collapse:collapse;margin-top:8px;font-size:12px;}
+.rtbl th{background:var(--navy);color:white;padding:5px 9px;text-align:left;}
+.rtbl td{padding:5px 9px;border-bottom:1px solid var(--border);}
+.rtbl td:first-child{font-weight:600;color:var(--navy);}
+.rtbl tr:last-child td{border-bottom:none;}
+.sig{background:var(--amber-l);color:var(--amber);border-radius:3px;padding:1px 5px;font-size:10px;font-weight:600;}
+
+.q{margin-bottom:18px;}
+.ql{font-size:13px;font-weight:600;color:var(--navy);margin-bottom:8px;display:flex;align-items:flex-start;gap:7px;line-height:1.5;}
+.qn{width:20px;height:20px;border-radius:50%;background:var(--navy);color:white;font-size:9px;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;font-weight:700;}
+.sent{font-style:italic;font-size:13.5px;line-height:1.7;padding:9px 12px;background:var(--ivory);border-radius:7px;border-left:3px solid var(--blue);margin-bottom:9px;}
+
+.opts{display:flex;flex-direction:column;gap:5px;}
+.opt{display:flex;align-items:center;gap:8px;padding:8px 12px;border:2px solid var(--border);border-radius:8px;cursor:pointer;font-size:13px;transition:all .15s;background:white;}
+.opt:hover{border-color:var(--blue);background:var(--blue-l);}
+.opt.correct{border-color:var(--green);background:var(--green-l);color:var(--green);font-weight:500;}
+.opt.wrong{border-color:var(--red);background:var(--red-l);color:var(--red);}
+.ol{width:22px;height:22px;border-radius:50%;border:2px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;flex-shrink:0;transition:all .15s;}
+.opt.correct .ol{border-color:var(--green);background:var(--green);color:white;}
+.opt.wrong .ol{border-color:var(--red);background:var(--red);color:white;}
+
+.fill{width:100%;border:2px solid var(--border);border-radius:7px;padding:8px 11px;font-family:'DM Sans',sans-serif;font-size:13.5px;outline:none;transition:all .2s;background:white;}
+.fill:focus{border-color:var(--blue);}
+.fill.ok{border-color:var(--green);background:var(--green-l);}
+.fill.ko{border-color:var(--red);background:var(--red-l);}
+
+.fb{margin-top:7px;padding:7px 11px;border-radius:7px;font-size:12.5px;line-height:1.6;display:none;}
+.fb.show{display:block;}
+.fb.ok{background:var(--green-l);color:var(--green);border:1px solid #bbf7d0;}
+.fb.ko{background:var(--red-l);color:var(--red);border:1px solid #fecaca;}
+.btnv{margin-top:8px;padding:7px 18px;background:var(--navy);color:white;border:none;border-radius:100px;font-family:'DM Sans',sans-serif;font-size:11px;font-weight:500;cursor:pointer;}
+.btnv:hover{background:var(--blue);}
+
+.ew{cursor:pointer;padding:2px 3px;border-radius:3px;transition:background .1s;}
+.ew:hover{background:var(--amber-l);}
+.ew.pok{background:var(--red-l);border-bottom:2px solid var(--red);color:var(--red);font-weight:600;}
+.ew.pko{background:var(--green-l);border-bottom:2px solid var(--green);}
+
+.score-big{background:var(--navy);border-radius:12px;padding:24px;text-align:center;margin-bottom:16px;}
+.sb-n{font-family:'Playfair Display',serif;font-size:56px;font-weight:900;color:white;line-height:1;}
+.sb-n span{font-size:22px;color:rgba(255,255,255,.3);}
+.sb-g{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:16px;}
+.sb-i{background:rgba(255,255,255,.06);border-radius:7px;padding:10px;text-align:center;}
+.sb-in{font-size:18px;font-weight:700;color:var(--gold-l);}
+.sb-il{font-size:9px;color:rgba(255,255,255,.3);text-transform:uppercase;letter-spacing:.3px;margin-top:2px;}
+
+@media(max-width:600px){.tab{padding:8px 10px;font-size:10px;}.card{padding:14px;}}
+</style>
+</head>
+<body>
+
+<div class="hdr">
+  <h1>Grammaire <em>Intensive</em> — 150+ Questions</h1>
+  <p>Accord S/V &bull; Temps verbaux &bull; Articles &bull; Prepositions &bull; That/Than &bull; Passif &bull; Conditionnels &bull; Erreurs FR</p>
+  <div class="pills">
+    <div class="pill">&#10003; <strong id="cc">0</strong> correctes</div>
+    <div class="pill">&#10007; <strong id="wc">0</strong> fausses</div>
+    <div class="pill">&#127919; <strong id="sc">0%</strong></div>
+    <div class="pill">&#128197; <strong id="tc">0</strong>/150+</div>
+  </div>
+</div>
+
+<div class="tabs">
+  <button class="tab active" onclick="S('accord',this)">&#9998; Accord S/V</button>
+  <button class="tab" onclick="S('temps',this)">&#9203; Temps</button>
+  <button class="tab" onclick="S('articles',this)">&#128214; Articles</button>
+  <button class="tab" onclick="S('prep',this)">&#128279; Prepositions</button>
+  <button class="tab" onclick="S('thattan',this)">&#10067; That/Than</button>
+  <button class="tab" onclick="S('passif',this)">&#128260; Passif</button>
+  <button class="tab" onclick="S('cond',this)">&#9881; Conditionnel</button>
+  <button class="tab" onclick="S('erreurs',this)">&#128270; Erreurs FR</button>
+  <button class="tab" onclick="S('mixte',this)">&#127381; Quiz Mixte</button>
+  <button class="tab" onclick="S('score',this)">&#128202; Score</button>
+  <button class="tab" onclick="S('progress',this)">&#128200; Progression</button>
+</div>
+
+<div class="main">
+<div class="pb"><div class="pbf" id="pb" style="width:0%"></div></div>
+
+<!-- ACCORD S/V -->
+<div class="section active" id="section-accord">
+  <div class="card">
+    <div class="card-hdr"><span class="badge bg">Accord S/V</span><div><div class="card-title">Accord Sujet / Verbe — 15 questions</div><div class="card-sub">Identifie le VRAI sujet avant d'accorder</div></div></div>
+    <div class="rule"><strong>Regle :</strong> Le verbe s'accorde avec le VRAI sujet — pas le mot le plus proche.<br>
+    Social media <strong>has</strong> &nbsp;|&nbsp; The causes <strong>are</strong> &nbsp;|&nbsp; Each <strong>has</strong> &nbsp;|&nbsp; It <strong>has</strong> &nbsp;|&nbsp; Researchers <strong>agree</strong></div>
+
+    <div class="q"><div class="ql"><div class="qn">1</div>The causes of Rome's fall ___ still debated today.</div>
+    <div class="opts" id="sv1"><div class="opt" onclick="M('sv1',this,'B')" data-v="A"><div class="ol">A</div>was</div><div class="opt" onclick="M('sv1',this,'B')" data-v="B"><div class="ol">B</div>are</div><div class="opt" onclick="M('sv1',this,'B')" data-v="C"><div class="ol">C</div>is</div><div class="opt" onclick="M('sv1',this,'B')" data-v="D"><div class="ol">D</div>were</div></div><div class="fb" id="sv1-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">2</div>Social media ___ a significant impact on mental health.</div>
+    <div class="opts" id="sv2"><div class="opt" onclick="M('sv2',this,'A')" data-v="A"><div class="ol">A</div>has</div><div class="opt" onclick="M('sv2',this,'A')" data-v="B"><div class="ol">B</div>have</div><div class="opt" onclick="M('sv2',this,'A')" data-v="C"><div class="ol">C</div>are having</div><div class="opt" onclick="M('sv2',this,'A')" data-v="D"><div class="ol">D</div>had</div></div><div class="fb" id="sv2-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">3</div>The results of the study ___ a different interpretation.</div>
+    <div class="opts" id="sv3"><div class="opt" onclick="M('sv3',this,'B')" data-v="A"><div class="ol">A</div>suggests</div><div class="opt" onclick="M('sv3',this,'B')" data-v="B"><div class="ol">B</div>suggest</div><div class="opt" onclick="M('sv3',this,'B')" data-v="C"><div class="ol">C</div>is suggesting</div><div class="opt" onclick="M('sv3',this,'B')" data-v="D"><div class="ol">D</div>suggested</div></div><div class="fb" id="sv3-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">4</div>Each of the emperors ___ a different governing style.</div>
+    <div class="opts" id="sv4"><div class="opt" onclick="M('sv4',this,'A')" data-v="A"><div class="ol">A</div>has</div><div class="opt" onclick="M('sv4',this,'A')" data-v="B"><div class="ol">B</div>have</div><div class="opt" onclick="M('sv4',this,'A')" data-v="C"><div class="ol">C</div>had been</div><div class="opt" onclick="M('sv4',this,'A')" data-v="D"><div class="ol">D</div>were</div></div><div class="fb" id="sv4-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">5</div>It ___ been shown that social media affects sleep.</div>
+    <div class="opts" id="sv5"><div class="opt" onclick="M('sv5',this,'B')" data-v="A"><div class="ol">A</div>have</div><div class="opt" onclick="M('sv5',this,'B')" data-v="B"><div class="ol">B</div>has</div><div class="opt" onclick="M('sv5',this,'B')" data-v="C"><div class="ol">C</div>had</div><div class="opt" onclick="M('sv5',this,'B')" data-v="D"><div class="ol">D</div>having</div></div><div class="fb" id="sv5-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">6</div>Every student ___ the right to quality education.</div>
+    <div class="opts" id="sv6"><div class="opt" onclick="M('sv6',this,'A')" data-v="A"><div class="ol">A</div>has</div><div class="opt" onclick="M('sv6',this,'A')" data-v="B"><div class="ol">B</div>have</div><div class="opt" onclick="M('sv6',this,'A')" data-v="C"><div class="ol">C</div>are having</div><div class="opt" onclick="M('sv6',this,'A')" data-v="D"><div class="ol">D</div>had been</div></div><div class="fb" id="sv6-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">7</div>The number of studies on this topic ___ increased significantly.</div>
+    <div class="opts" id="sv7"><div class="opt" onclick="M('sv7',this,'A')" data-v="A"><div class="ol">A</div>has</div><div class="opt" onclick="M('sv7',this,'A')" data-v="B"><div class="ol">B</div>have</div><div class="opt" onclick="M('sv7',this,'A')" data-v="C"><div class="ol">C</div>are</div><div class="opt" onclick="M('sv7',this,'A')" data-v="D"><div class="ol">D</div>were</div></div><div class="fb" id="sv7-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">8</div>Researchers and historians ___ that the process was complex.</div>
+    <div class="opts" id="sv8"><div class="opt" onclick="M('sv8',this,'B')" data-v="A"><div class="ol">A</div>agrees</div><div class="opt" onclick="M('sv8',this,'B')" data-v="B"><div class="ol">B</div>agree</div><div class="opt" onclick="M('sv8',this,'B')" data-v="C"><div class="ol">C</div>has agreed</div><div class="opt" onclick="M('sv8',this,'B')" data-v="D"><div class="ol">D</div>is agreeing</div></div><div class="fb" id="sv8-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">9</div>Neither the text nor the lecturer ___ a definitive answer.</div>
+    <div class="opts" id="sv9"><div class="opt" onclick="M('sv9',this,'A')" data-v="A"><div class="ol">A</div>provides</div><div class="opt" onclick="M('sv9',this,'A')" data-v="B"><div class="ol">B</div>provide</div><div class="opt" onclick="M('sv9',this,'A')" data-v="C"><div class="ol">C</div>provided</div><div class="opt" onclick="M('sv9',this,'A')" data-v="D"><div class="ol">D</div>are providing</div></div><div class="fb" id="sv9-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">10</div>The evidence from multiple studies ___ that the decline was gradual.</div>
+    <div class="opts" id="sv10"><div class="opt" onclick="M('sv10',this,'A')" data-v="A"><div class="ol">A</div>indicates</div><div class="opt" onclick="M('sv10',this,'A')" data-v="B"><div class="ol">B</div>indicate</div><div class="opt" onclick="M('sv10',this,'A')" data-v="C"><div class="ol">C</div>are indicating</div><div class="opt" onclick="M('sv10',this,'A')" data-v="D"><div class="ol">D</div>indicated</div></div><div class="fb" id="sv10-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">11</div>A number of factors ___ contributed to Rome's decline.</div>
+    <div class="opts" id="sv11"><div class="opt" onclick="M('sv11',this,'B')" data-v="A"><div class="ol">A</div>has</div><div class="opt" onclick="M('sv11',this,'B')" data-v="B"><div class="ol">B</div>have</div><div class="opt" onclick="M('sv11',this,'B')" data-v="C"><div class="ol">C</div>is</div><div class="opt" onclick="M('sv11',this,'B')" data-v="D"><div class="ol">D</div>was</div></div><div class="fb" id="sv11-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">12</div>The data collected by researchers ___ clear patterns of behaviour.</div>
+    <div class="opts" id="sv12"><div class="opt" onclick="M('sv12',this,'A')" data-v="A"><div class="ol">A</div>shows</div><div class="opt" onclick="M('sv12',this,'A')" data-v="B"><div class="ol">B</div>show</div><div class="opt" onclick="M('sv12',this,'A')" data-v="C"><div class="ol">C</div>are showing</div><div class="opt" onclick="M('sv12',this,'A')" data-v="D"><div class="ol">D</div>showed</div></div><div class="fb" id="sv12-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">13</div>The impact of social media on young people ___ well documented.</div>
+    <div class="opts" id="sv13"><div class="opt" onclick="M('sv13',this,'B')" data-v="A"><div class="ol">A</div>are</div><div class="opt" onclick="M('sv13',this,'B')" data-v="B"><div class="ol">B</div>is</div><div class="opt" onclick="M('sv13',this,'B')" data-v="C"><div class="ol">C</div>were</div><div class="opt" onclick="M('sv13',this,'B')" data-v="D"><div class="ol">D</div>have been</div></div><div class="fb" id="sv13-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">14</div>Either the lecturer or the text ___ wrong about this point.</div>
+    <div class="opts" id="sv14"><div class="opt" onclick="M('sv14',this,'A')" data-v="A"><div class="ol">A</div>is</div><div class="opt" onclick="M('sv14',this,'A')" data-v="B"><div class="ol">B</div>are</div><div class="opt" onclick="M('sv14',this,'A')" data-v="C"><div class="ol">C</div>were</div><div class="opt" onclick="M('sv14',this,'A')" data-v="D"><div class="ol">D</div>have been</div></div><div class="fb" id="sv14-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">15</div>The majority of historians ___ that Rome fell gradually.</div>
+    <div class="opts" id="sv15"><div class="opt" onclick="M('sv15',this,'B')" data-v="A"><div class="ol">A</div>believes</div><div class="opt" onclick="M('sv15',this,'B')" data-v="B"><div class="ol">B</div>believe</div><div class="opt" onclick="M('sv15',this,'B')" data-v="C"><div class="ol">C</div>has believed</div><div class="opt" onclick="M('sv15',this,'B')" data-v="D"><div class="ol">D</div>is believing</div></div><div class="fb" id="sv15-fb"></div></div>
+  </div>
+</div>
+
+<!-- TEMPS VERBAUX -->
+<div class="section" id="section-temps">
+  <div class="card">
+    <div class="card-hdr"><span class="badge bt">Temps</span><div><div class="card-title">Temps Verbaux — 15 questions</div><div class="card-sub">Presnt simple / Preterit / Present Perfect / Plus-que-parfait</div></div></div>
+    <div class="rule"><strong>Signal = temps :</strong> <span class="sig">last year/ago/in 1928</span> → preterit &nbsp;|&nbsp; <span class="sig">for/since/recently</span> → present perfect &nbsp;|&nbsp; <span class="sig">by the time/before/if type 3</span> → PQP &nbsp;|&nbsp; <span class="sig">always/generally</span> → present simple</div>
+
+    <div class="q"><div class="ql"><div class="qn">1</div>Fleming ___ penicillin in 1928. <span class="sig">1928</span></div>
+    <input class="fill" id="tv1" placeholder="discovered..."><div class="fb" id="tv1-fb"></div><div><button class="btnv" onclick="C('tv1','discovered')">Verifier</button></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">2</div>Scientists ___ dark matter for decades now. <span class="sig">for + encore</span></div>
+    <div class="opts" id="tv2"><div class="opt" onclick="M('tv2',this,'C')" data-v="A"><div class="ol">A</div>study</div><div class="opt" onclick="M('tv2',this,'C')" data-v="B"><div class="ol">B</div>studied</div><div class="opt" onclick="M('tv2',this,'C')" data-v="C"><div class="ol">C</div>have studied</div><div class="opt" onclick="M('tv2',this,'C')" data-v="D"><div class="ol">D</div>had studied</div></div><div class="fb" id="tv2-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">3</div>Rome ___ in 476 AD. <span class="sig">476 AD = date</span></div>
+    <div class="opts" id="tv3"><div class="opt" onclick="M('tv3',this,'B')" data-v="A"><div class="ol">A</div>has fallen</div><div class="opt" onclick="M('tv3',this,'B')" data-v="B"><div class="ol">B</div>fell</div><div class="opt" onclick="M('tv3',this,'B')" data-v="C"><div class="ol">C</div>had fallen</div><div class="opt" onclick="M('tv3',this,'B')" data-v="D"><div class="ol">D</div>falls</div></div><div class="fb" id="tv3-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">4</div>The lecturer ___ that the decline was gradual. (present — il dit ca maintenant)</div>
+    <div class="opts" id="tv4"><div class="opt" onclick="M('tv4',this,'A')" data-v="A"><div class="ol">A</div>argues</div><div class="opt" onclick="M('tv4',this,'A')" data-v="B"><div class="ol">B</div>argued</div><div class="opt" onclick="M('tv4',this,'A')" data-v="C"><div class="ol">C</div>had argued</div><div class="opt" onclick="M('tv4',this,'A')" data-v="D"><div class="ol">D</div>has been arguing</div></div><div class="fb" id="tv4-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">5</div>By the time the barbarians arrived, Rome already ___ significantly. <span class="sig">before = PQP</span></div>
+    <div class="opts" id="tv5"><div class="opt" onclick="M('tv5',this,'C')" data-v="A"><div class="ol">A</div>weakened</div><div class="opt" onclick="M('tv5',this,'C')" data-v="B"><div class="ol">B</div>has weakened</div><div class="opt" onclick="M('tv5',this,'C')" data-v="C"><div class="ol">C</div>had weakened</div><div class="opt" onclick="M('tv5',this,'C')" data-v="D"><div class="ol">D</div>weakens</div></div><div class="fb" id="tv5-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">6</div>Research ___ that social media affects sleep. <span class="sig">resultat visible maintenant</span></div>
+    <div class="opts" id="tv6"><div class="opt" onclick="M('tv6',this,'C')" data-v="A"><div class="ol">A</div>showed</div><div class="opt" onclick="M('tv6',this,'C')" data-v="B"><div class="ol">B</div>shows</div><div class="opt" onclick="M('tv6',this,'C')" data-v="C"><div class="ol">C</div>has shown</div><div class="opt" onclick="M('tv6',this,'C')" data-v="D"><div class="ol">D</div>had shown</div></div><div class="fb" id="tv6-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">7</div>My mother ___ care of me when I was young. <span class="sig">when I was = passe</span></div>
+    <div class="opts" id="tv7"><div class="opt" onclick="M('tv7',this,'B')" data-v="A"><div class="ol">A</div>takes</div><div class="opt" onclick="M('tv7',this,'B')" data-v="B"><div class="ol">B</div>took</div><div class="opt" onclick="M('tv7',this,'B')" data-v="C"><div class="ol">C</div>has taken</div><div class="opt" onclick="M('tv7',this,'B')" data-v="D"><div class="ol">D</div>had been taking</div></div><div class="fb" id="tv7-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">8</div>I ___ this place last year. <span class="sig">last year</span></div>
+    <input class="fill" id="tv8" placeholder="visited..."><div class="fb" id="tv8-fb"></div><div><button class="btnv" onclick="C('tv8','visited')">Verifier</button></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">9</div>Historians ___ about this topic for centuries. <span class="sig">for + toujours</span></div>
+    <div class="opts" id="tv9"><div class="opt" onclick="M('tv9',this,'C')" data-v="A"><div class="ol">A</div>debated</div><div class="opt" onclick="M('tv9',this,'C')" data-v="B"><div class="ol">B</div>debate</div><div class="opt" onclick="M('tv9',this,'C')" data-v="C"><div class="ol">C</div>have debated</div><div class="opt" onclick="M('tv9',this,'C')" data-v="D"><div class="ol">D</div>had debated</div></div><div class="fb" id="tv9-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">10</div>If the emperors ___ stronger, Rome would have survived. <span class="sig">type 3</span></div>
+    <div class="opts" id="tv10"><div class="opt" onclick="M('tv10',this,'C')" data-v="A"><div class="ol">A</div>were</div><div class="opt" onclick="M('tv10',this,'C')" data-v="B"><div class="ol">B</div>would have been</div><div class="opt" onclick="M('tv10',this,'C')" data-v="C"><div class="ol">C</div>had been</div><div class="opt" onclick="M('tv10',this,'C')" data-v="D"><div class="ol">D</div>have been</div></div><div class="fb" id="tv10-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">11</div>Since 1928, penicillin ___ millions of lives. <span class="sig">since</span></div>
+    <div class="opts" id="tv11"><div class="opt" onclick="M('tv11',this,'B')" data-v="A"><div class="ol">A</div>saved</div><div class="opt" onclick="M('tv11',this,'B')" data-v="B"><div class="ol">B</div>has saved</div><div class="opt" onclick="M('tv11',this,'B')" data-v="C"><div class="ol">C</div>saves</div><div class="opt" onclick="M('tv11',this,'B')" data-v="D"><div class="ol">D</div>had saved</div></div><div class="fb" id="tv11-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">12</div>The domestication of animals ___ approximately 15,000 years ago. <span class="sig">ago</span></div>
+    <input class="fill" id="tv12" placeholder="began..."><div class="fb" id="tv12-fb"></div><div><button class="btnv" onclick="C('tv12','began','started','occurred')">Verifier</button></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">13</div>The text ___ three main arguments about Rome's fall. (present — le texte dit ca)</div>
+    <div class="opts" id="tv13"><div class="opt" onclick="M('tv13',this,'A')" data-v="A"><div class="ol">A</div>presents</div><div class="opt" onclick="M('tv13',this,'A')" data-v="B"><div class="ol">B</div>presented</div><div class="opt" onclick="M('tv13',this,'A')" data-v="C"><div class="ol">C</div>has presented</div><div class="opt" onclick="M('tv13',this,'A')" data-v="D"><div class="ol">D</div>had presented</div></div><div class="fb" id="tv13-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">14</div>Before the vaccine ___, thousands of people ___ each year. <span class="sig">PQP + preterit</span></div>
+    <div class="opts" id="tv14"><div class="opt" onclick="M('tv14',this,'C')" data-v="A"><div class="ol">A</div>existed / die</div><div class="opt" onclick="M('tv14',this,'C')" data-v="B"><div class="ol">B</div>exists / died</div><div class="opt" onclick="M('tv14',this,'C')" data-v="C"><div class="ol">C</div>existed / died</div><div class="opt" onclick="M('tv14',this,'C')" data-v="D"><div class="ol">D</div>had existed / had died</div></div><div class="fb" id="tv14-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">15</div>I ___ progress in my courses since I changed my study method. <span class="sig">since</span></div>
+    <div class="opts" id="tv15"><div class="opt" onclick="M('tv15',this,'B')" data-v="A"><div class="ol">A</div>made</div><div class="opt" onclick="M('tv15',this,'B')" data-v="B"><div class="ol">B</div>have made</div><div class="opt" onclick="M('tv15',this,'B')" data-v="C"><div class="ol">C</div>make</div><div class="opt" onclick="M('tv15',this,'B')" data-v="D"><div class="ol">D</div>had made</div></div><div class="fb" id="tv15-fb"></div></div>
+  </div>
+</div>
+
+<!-- ARTICLES -->
+<div class="section" id="section-articles">
+  <div class="card">
+    <div class="card-hdr"><span class="badge bp">Articles</span><div><div class="card-title">A / An / The / Ø — 15 questions</div><div class="card-sub">L'erreur la plus frequente chez les francophones</div></div></div>
+    <div class="rule"><strong>A</strong> = consonne, non specifique &nbsp;|&nbsp; <strong>AN</strong> = voyelle (a,e,i,o,u), non specifique &nbsp;|&nbsp; <strong>THE</strong> = specifique/unique &nbsp;|&nbsp; <strong>Ø</strong> = general/pays/langues</div>
+
+    <div class="q"><div class="ql"><div class="qn">1</div>I want to become ___ engineer.</div>
+    <div class="opts" id="ar1"><div class="opt" onclick="M('ar1',this,'B')" data-v="A"><div class="ol">A</div>a</div><div class="opt" onclick="M('ar1',this,'B')" data-v="B"><div class="ol">B</div>an</div><div class="opt" onclick="M('ar1',this,'B')" data-v="C"><div class="ol">C</div>the</div><div class="opt" onclick="M('ar1',this,'B')" data-v="D"><div class="ol">D</div>Ø</div></div><div class="fb" id="ar1-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">2</div>___ discovery of penicillin changed medicine forever.</div>
+    <div class="opts" id="ar2"><div class="opt" onclick="M('ar2',this,'C')" data-v="A"><div class="ol">A</div>A</div><div class="opt" onclick="M('ar2',this,'C')" data-v="B"><div class="ol">B</div>An</div><div class="opt" onclick="M('ar2',this,'C')" data-v="C"><div class="ol">C</div>The</div><div class="opt" onclick="M('ar2',this,'C')" data-v="D"><div class="ol">D</div>Ø</div></div><div class="fb" id="ar2-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">3</div>She is ___ inspiring person who changed my life.</div>
+    <div class="opts" id="ar3"><div class="opt" onclick="M('ar3',this,'A')" data-v="A"><div class="ol">A</div>an</div><div class="opt" onclick="M('ar3',this,'A')" data-v="B"><div class="ol">B</div>a</div><div class="opt" onclick="M('ar3',this,'A')" data-v="C"><div class="ol">C</div>the</div><div class="opt" onclick="M('ar3',this,'A')" data-v="D"><div class="ol">D</div>Ø</div></div><div class="fb" id="ar3-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">4</div>I went to ___ mountains last summer.</div>
+    <div class="opts" id="ar4"><div class="opt" onclick="M('ar4',this,'C')" data-v="A"><div class="ol">A</div>a</div><div class="opt" onclick="M('ar4',this,'C')" data-v="B"><div class="ol">B</div>an</div><div class="opt" onclick="M('ar4',this,'C')" data-v="C"><div class="ol">C</div>the</div><div class="opt" onclick="M('ar4',this,'C')" data-v="D"><div class="ol">D</div>Ø</div></div><div class="fb" id="ar4-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">5</div>___ social media affects ___ mental health of young people.</div>
+    <div class="opts" id="ar5"><div class="opt" onclick="M('ar5',this,'C')" data-v="A"><div class="ol">A</div>The / a</div><div class="opt" onclick="M('ar5',this,'C')" data-v="B"><div class="ol">B</div>A / the</div><div class="opt" onclick="M('ar5',this,'C')" data-v="C"><div class="ol">C</div>Ø / the</div><div class="opt" onclick="M('ar5',this,'C')" data-v="D"><div class="ol">D</div>The / Ø</div></div><div class="fb" id="ar5-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">6</div>He made ___ outstanding contribution to ___ science.</div>
+    <div class="opts" id="ar6"><div class="opt" onclick="M('ar6',this,'B')" data-v="A"><div class="ol">A</div>a / the</div><div class="opt" onclick="M('ar6',this,'B')" data-v="B"><div class="ol">B</div>an / Ø</div><div class="opt" onclick="M('ar6',this,'B')" data-v="C"><div class="ol">C</div>the / a</div><div class="opt" onclick="M('ar6',this,'B')" data-v="D"><div class="ol">D</div>an / the</div></div><div class="fb" id="ar6-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">7</div>___ fall of ___ Roman Empire began in ___ 3rd century.</div>
+    <div class="opts" id="ar7"><div class="opt" onclick="M('ar7',this,'A')" data-v="A"><div class="ol">A</div>The / the / the</div><div class="opt" onclick="M('ar7',this,'A')" data-v="B"><div class="ol">B</div>A / a / a</div><div class="opt" onclick="M('ar7',this,'A')" data-v="C"><div class="ol">C</div>The / Ø / a</div><div class="opt" onclick="M('ar7',this,'A')" data-v="D"><div class="ol">D</div>Ø / the / the</div></div><div class="fb" id="ar7-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">8</div>Fleming was ___ scientist who worked at ___ university in London.</div>
+    <div class="opts" id="ar8"><div class="opt" onclick="M('ar8',this,'B')" data-v="A"><div class="ol">A</div>the / the</div><div class="opt" onclick="M('ar8',this,'B')" data-v="B"><div class="ol">B</div>a / a</div><div class="opt" onclick="M('ar8',this,'B')" data-v="C"><div class="ol">C</div>an / the</div><div class="opt" onclick="M('ar8',this,'B')" data-v="D"><div class="ol">D</div>a / the</div></div><div class="fb" id="ar8-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">9</div>It was ___ remarkable discovery that changed ___ history of medicine.</div>
+    <div class="opts" id="ar9"><div class="opt" onclick="M('ar9',this,'B')" data-v="A"><div class="ol">A</div>the / the</div><div class="opt" onclick="M('ar9',this,'B')" data-v="B"><div class="ol">B</div>a / the</div><div class="opt" onclick="M('ar9',this,'B')" data-v="C"><div class="ol">C</div>an / a</div><div class="opt" onclick="M('ar9',this,'B')" data-v="D"><div class="ol">D</div>a / Ø</div></div><div class="fb" id="ar9-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">10</div>I study at ___ university in Paris. It is ___ excellent institution.</div>
+    <div class="opts" id="ar10"><div class="opt" onclick="M('ar10',this,'A')" data-v="A"><div class="ol">A</div>a / an</div><div class="opt" onclick="M('ar10',this,'A')" data-v="B"><div class="ol">B</div>the / the</div><div class="opt" onclick="M('ar10',this,'A')" data-v="C"><div class="ol">C</div>Ø / a</div><div class="opt" onclick="M('ar10',this,'A')" data-v="D"><div class="ol">D</div>a / the</div></div><div class="fb" id="ar10-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">11</div>___ wolves that approached human settlements were not aggressive.</div>
+    <div class="opts" id="ar11"><div class="opt" onclick="M('ar11',this,'C')" data-v="A"><div class="ol">A</div>A</div><div class="opt" onclick="M('ar11',this,'C')" data-v="B"><div class="ol">B</div>Ø</div><div class="opt" onclick="M('ar11',this,'C')" data-v="C"><div class="ol">C</div>The</div><div class="opt" onclick="M('ar11',this,'C')" data-v="D"><div class="ol">D</div>An</div></div><div class="fb" id="ar11-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">12</div>She wants to pursue ___ career in ___ medicine.</div>
+    <div class="opts" id="ar12"><div class="opt" onclick="M('ar12',this,'B')" data-v="A"><div class="ol">A</div>the / the</div><div class="opt" onclick="M('ar12',this,'B')" data-v="B"><div class="ol">B</div>a / Ø</div><div class="opt" onclick="M('ar12',this,'B')" data-v="C"><div class="ol">C</div>a / a</div><div class="opt" onclick="M('ar12',this,'B')" data-v="D"><div class="ol">D</div>Ø / Ø</div></div><div class="fb" id="ar12-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">13</div>___ sun is ___ star at ___ centre of our solar system.</div>
+    <div class="opts" id="ar13"><div class="opt" onclick="M('ar13',this,'A')" data-v="A"><div class="ol">A</div>The / a / the</div><div class="opt" onclick="M('ar13',this,'A')" data-v="B"><div class="ol">B</div>A / a / a</div><div class="opt" onclick="M('ar13',this,'A')" data-v="C"><div class="ol">C</div>The / the / the</div><div class="opt" onclick="M('ar13',this,'A')" data-v="D"><div class="ol">D</div>Ø / a / the</div></div><div class="fb" id="ar13-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">14</div>I speak ___ English and ___ French fluently.</div>
+    <div class="opts" id="ar14"><div class="opt" onclick="M('ar14',this,'D')" data-v="A"><div class="ol">A</div>the / the</div><div class="opt" onclick="M('ar14',this,'D')" data-v="B"><div class="ol">B</div>a / a</div><div class="opt" onclick="M('ar14',this,'D')" data-v="C"><div class="ol">C</div>the / Ø</div><div class="opt" onclick="M('ar14',this,'D')" data-v="D"><div class="ol">D</div>Ø / Ø</div></div><div class="fb" id="ar14-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">15</div>___ information provided in the report ___ crucial.</div>
+    <div class="opts" id="ar15"><div class="opt" onclick="M('ar15',this,'A')" data-v="A"><div class="ol">A</div>The / is</div><div class="opt" onclick="M('ar15',this,'A')" data-v="B"><div class="ol">B</div>An / are</div><div class="opt" onclick="M('ar15',this,'A')" data-v="C"><div class="ol">C</div>A / is</div><div class="opt" onclick="M('ar15',this,'A')" data-v="D"><div class="ol">D</div>Ø / are</div></div><div class="fb" id="ar15-fb"></div></div>
+  </div>
+</div>
+
+<!-- PREPOSITIONS -->
+<div class="section" id="section-prep">
+  <div class="card">
+    <div class="card-hdr"><span class="badge ba">Prepositions</span><div><div class="card-title">Prepositions — 15 questions</div><div class="card-sub">In / On / At / For / By / Of / With — les pieges francophones</div></div></div>
+    <div class="rule">arrived <strong>in</strong> Canada &nbsp;|&nbsp; interested <strong>in</strong> &nbsp;|&nbsp; good <strong>at</strong> &nbsp;|&nbsp; depends <strong>on</strong> &nbsp;|&nbsp; based <strong>on</strong> &nbsp;|&nbsp; responsible <strong>for</strong> &nbsp;|&nbsp; impact <strong>on</strong> &nbsp;|&nbsp; by accident</div>
+
+    <div class="q"><div class="ql"><div class="qn">1</div>I arrived ___ Canada in 2020.</div>
+    <div class="opts" id="pr1"><div class="opt" onclick="M('pr1',this,'B')" data-v="A"><div class="ol">A</div>to</div><div class="opt" onclick="M('pr1',this,'B')" data-v="B"><div class="ol">B</div>in</div><div class="opt" onclick="M('pr1',this,'B')" data-v="C"><div class="ol">C</div>at</div><div class="opt" onclick="M('pr1',this,'B')" data-v="D"><div class="ol">D</div>on</div></div><div class="fb" id="pr1-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">2</div>I am interested ___ science and technology.</div>
+    <div class="opts" id="pr2"><div class="opt" onclick="M('pr2',this,'C')" data-v="A"><div class="ol">A</div>by</div><div class="opt" onclick="M('pr2',this,'C')" data-v="B"><div class="ol">B</div>for</div><div class="opt" onclick="M('pr2',this,'C')" data-v="C"><div class="ol">C</div>in</div><div class="opt" onclick="M('pr2',this,'C')" data-v="D"><div class="ol">D</div>at</div></div><div class="fb" id="pr2-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">3</div>She is very good ___ mathematics.</div>
+    <div class="opts" id="pr3"><div class="opt" onclick="M('pr3',this,'A')" data-v="A"><div class="ol">A</div>at</div><div class="opt" onclick="M('pr3',this,'A')" data-v="B"><div class="ol">B</div>in</div><div class="opt" onclick="M('pr3',this,'A')" data-v="C"><div class="ol">C</div>for</div><div class="opt" onclick="M('pr3',this,'A')" data-v="D"><div class="ol">D</div>on</div></div><div class="fb" id="pr3-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">4</div>This depends ___ the context and the evidence available.</div>
+    <div class="opts" id="pr4"><div class="opt" onclick="M('pr4',this,'B')" data-v="A"><div class="ol">A</div>of</div><div class="opt" onclick="M('pr4',this,'B')" data-v="B"><div class="ol">B</div>on</div><div class="opt" onclick="M('pr4',this,'B')" data-v="C"><div class="ol">C</div>from</div><div class="opt" onclick="M('pr4',this,'B')" data-v="D"><div class="ol">D</div>in</div></div><div class="fb" id="pr4-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">5</div>I graduated ___ university last year.</div>
+    <div class="opts" id="pr5"><div class="opt" onclick="M('pr5',this,'A')" data-v="A"><div class="ol">A</div>from</div><div class="opt" onclick="M('pr5',this,'A')" data-v="B"><div class="ol">B</div>of</div><div class="opt" onclick="M('pr5',this,'A')" data-v="C"><div class="ol">C</div>in</div><div class="opt" onclick="M('pr5',this,'A')" data-v="D"><div class="ol">D</div>at</div></div><div class="fb" id="pr5-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">6</div>The study is based ___ new evidence from recent research.</div>
+    <div class="opts" id="pr6"><div class="opt" onclick="M('pr6',this,'B')" data-v="A"><div class="ol">A</div>in</div><div class="opt" onclick="M('pr6',this,'B')" data-v="B"><div class="ol">B</div>on</div><div class="opt" onclick="M('pr6',this,'B')" data-v="C"><div class="ol">C</div>from</div><div class="opt" onclick="M('pr6',this,'B')" data-v="D"><div class="ol">D</div>of</div></div><div class="fb" id="pr6-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">7</div>Penicillin was discovered ___ accident ___ 1928.</div>
+    <div class="opts" id="pr7"><div class="opt" onclick="M('pr7',this,'A')" data-v="A"><div class="ol">A</div>by / in</div><div class="opt" onclick="M('pr7',this,'A')" data-v="B"><div class="ol">B</div>in / at</div><div class="opt" onclick="M('pr7',this,'A')" data-v="C"><div class="ol">C</div>on / in</div><div class="opt" onclick="M('pr7',this,'A')" data-v="D"><div class="ol">D</div>by / on</div></div><div class="fb" id="pr7-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">8</div>Rome's fall had a profound impact ___ Western civilisation.</div>
+    <div class="opts" id="pr8"><div class="opt" onclick="M('pr8',this,'B')" data-v="A"><div class="ol">A</div>in</div><div class="opt" onclick="M('pr8',this,'B')" data-v="B"><div class="ol">B</div>on</div><div class="opt" onclick="M('pr8',this,'B')" data-v="C"><div class="ol">C</div>to</div><div class="opt" onclick="M('pr8',this,'B')" data-v="D"><div class="ol">D</div>for</div></div><div class="fb" id="pr8-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">9</div>She is responsible ___ managing the entire research project.</div>
+    <div class="opts" id="pr9"><div class="opt" onclick="M('pr9',this,'A')" data-v="A"><div class="ol">A</div>for</div><div class="opt" onclick="M('pr9',this,'A')" data-v="B"><div class="ol">B</div>of</div><div class="opt" onclick="M('pr9',this,'A')" data-v="C"><div class="ol">C</div>in</div><div class="opt" onclick="M('pr9',this,'A')" data-v="D"><div class="ol">D</div>at</div></div><div class="fb" id="pr9-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">10</div>The results are consistent ___ previous findings.</div>
+    <div class="opts" id="pr10"><div class="opt" onclick="M('pr10',this,'C')" data-v="A"><div class="ol">A</div>to</div><div class="opt" onclick="M('pr10',this,'C')" data-v="B"><div class="ol">B</div>for</div><div class="opt" onclick="M('pr10',this,'C')" data-v="C"><div class="ol">C</div>with</div><div class="opt" onclick="M('pr10',this,'C')" data-v="D"><div class="ol">D</div>of</div></div><div class="fb" id="pr10-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">11</div>I am proud ___ what I have achieved so far.</div>
+    <div class="opts" id="pr11"><div class="opt" onclick="M('pr11',this,'A')" data-v="A"><div class="ol">A</div>of</div><div class="opt" onclick="M('pr11',this,'A')" data-v="B"><div class="ol">B</div>for</div><div class="opt" onclick="M('pr11',this,'A')" data-v="C"><div class="ol">C</div>in</div><div class="opt" onclick="M('pr11',this,'A')" data-v="D"><div class="ol">D</div>at</div></div><div class="fb" id="pr11-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">12</div>This theory is different ___ what was previously believed.</div>
+    <div class="opts" id="pr12"><div class="opt" onclick="M('pr12',this,'C')" data-v="A"><div class="ol">A</div>to</div><div class="opt" onclick="M('pr12',this,'C')" data-v="B"><div class="ol">B</div>than</div><div class="opt" onclick="M('pr12',this,'C')" data-v="C"><div class="ol">C</div>from</div><div class="opt" onclick="M('pr12',this,'C')" data-v="D"><div class="ol">D</div>of</div></div><div class="fb" id="pr12-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">13</div>Scientists are working ___ a cure for the disease.</div>
+    <div class="opts" id="pr13"><div class="opt" onclick="M('pr13',this,'B')" data-v="A"><div class="ol">A</div>for</div><div class="opt" onclick="M('pr13',this,'B')" data-v="B"><div class="ol">B</div>on</div><div class="opt" onclick="M('pr13',this,'B')" data-v="C"><div class="ol">C</div>at</div><div class="opt" onclick="M('pr13',this,'C')" data-v="D"><div class="ol">D</div>in</div></div><div class="fb" id="pr13-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">14</div>The lecture focuses ___ the economic causes of Rome's decline.</div>
+    <div class="opts" id="pr14"><div class="opt" onclick="M('pr14',this,'B')" data-v="A"><div class="ol">A</div>in</div><div class="opt" onclick="M('pr14',this,'B')" data-v="B"><div class="ol">B</div>on</div><div class="opt" onclick="M('pr14',this,'B')" data-v="C"><div class="ol">C</div>at</div><div class="opt" onclick="M('pr14',this,'B')" data-v="D"><div class="ol">D</div>for</div></div><div class="fb" id="pr14-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">15</div>The decline of Rome resulted ___ a combination of factors.</div>
+    <div class="opts" id="pr15"><div class="opt" onclick="M('pr15',this,'C')" data-v="A"><div class="ol">A</div>of</div><div class="opt" onclick="M('pr15',this,'C')" data-v="B"><div class="ol">B</div>in</div><div class="opt" onclick="M('pr15',this,'C')" data-v="C"><div class="ol">C</div>from</div><div class="opt" onclick="M('pr15',this,'C')" data-v="D"><div class="ol">D</div>at</div></div><div class="fb" id="pr15-fb"></div></div>
+  </div>
+</div>
+
+<!-- THAT / THAN -->
+<div class="section" id="section-thattan">
+  <div class="card">
+    <div class="card-hdr"><span class="badge bp">That/Than</span><div><div class="card-title">THAT vs THAN — 15 questions</div><div class="card-sub">Test en 2 secondes : "plus que" → THAN / sinon → THAT</div></div></div>
+    <div class="rule"><strong>THAT</strong> = que/qui (apres verbe de rapport, relatif, so...that) &nbsp;|&nbsp; <strong>THAN</strong> = plus que / moins que (apres comparatif UNIQUEMENT)</div>
+
+    <div class="q"><div class="ql"><div class="qn">1</div>The text argues ___ Rome fell due to corruption.</div>
+    <div class="opts" id="tt1"><div class="opt" onclick="M('tt1',this,'A')" data-v="A"><div class="ol">A</div>that</div><div class="opt" onclick="M('tt1',this,'A')" data-v="B"><div class="ol">B</div>than</div></div><div class="fb" id="tt1-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">2</div>The decline was more gradual ___ historians had previously thought.</div>
+    <div class="opts" id="tt2"><div class="opt" onclick="M('tt2',this,'B')" data-v="A"><div class="ol">A</div>that</div><div class="opt" onclick="M('tt2',this,'B')" data-v="B"><div class="ol">B</div>than</div></div><div class="fb" id="tt2-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">3</div>It has been shown ___ social media affects sleep patterns.</div>
+    <div class="opts" id="tt3"><div class="opt" onclick="M('tt3',this,'A')" data-v="A"><div class="ol">A</div>that</div><div class="opt" onclick="M('tt3',this,'A')" data-v="B"><div class="ol">B</div>than</div></div><div class="fb" id="tt3-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">4</div>Rome was larger ___ any previous empire in history.</div>
+    <div class="opts" id="tt4"><div class="opt" onclick="M('tt4',this,'B')" data-v="A"><div class="ol">A</div>that</div><div class="opt" onclick="M('tt4',this,'B')" data-v="B"><div class="ol">B</div>than</div></div><div class="fb" id="tt4-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">5</div>Scholars suggest ___ wolves initiated domestication voluntarily.</div>
+    <div class="opts" id="tt5"><div class="opt" onclick="M('tt5',this,'A')" data-v="A"><div class="ol">A</div>that</div><div class="opt" onclick="M('tt5',this,'A')" data-v="B"><div class="ol">B</div>than</div></div><div class="fb" id="tt5-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">6</div>The process was faster ___ scientists had initially expected.</div>
+    <div class="opts" id="tt6"><div class="opt" onclick="M('tt6',this,'B')" data-v="A"><div class="ol">A</div>that</div><div class="opt" onclick="M('tt6',this,'B')" data-v="B"><div class="ol">B</div>than</div></div><div class="fb" id="tt6-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">7</div>It is evident ___ the causes of Rome's fall were multiple.</div>
+    <div class="opts" id="tt7"><div class="opt" onclick="M('tt7',this,'A')" data-v="A"><div class="ol">A</div>that</div><div class="opt" onclick="M('tt7',this,'A')" data-v="B"><div class="ol">B</div>than</div></div><div class="fb" id="tt7-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">8</div>The fall was less violent ___ the reading claims.</div>
+    <div class="opts" id="tt8"><div class="opt" onclick="M('tt8',this,'B')" data-v="A"><div class="ol">A</div>that</div><div class="opt" onclick="M('tt8',this,'B')" data-v="B"><div class="ol">B</div>than</div></div><div class="fb" id="tt8-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">9</div>Research indicates ___ the relationship is bidirectional.</div>
+    <div class="opts" id="tt9"><div class="opt" onclick="M('tt9',this,'A')" data-v="A"><div class="ol">A</div>that</div><div class="opt" onclick="M('tt9',this,'A')" data-v="B"><div class="ol">B</div>than</div></div><div class="fb" id="tt9-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">10</div>Penicillin proved more effective ___ any previous treatment.</div>
+    <div class="opts" id="tt10"><div class="opt" onclick="M('tt10',this,'B')" data-v="A"><div class="ol">A</div>that</div><div class="opt" onclick="M('tt10',this,'B')" data-v="B"><div class="ol">B</div>than</div></div><div class="fb" id="tt10-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">11</div>The lecturer contends ___ the barbarians integrated into Rome.</div>
+    <div class="opts" id="tt11"><div class="opt" onclick="M('tt11',this,'A')" data-v="A"><div class="ol">A</div>that</div><div class="opt" onclick="M('tt11',this,'A')" data-v="B"><div class="ol">B</div>than</div></div><div class="fb" id="tt11-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">12</div>Rome was so vast ___ it became impossible to defend.</div>
+    <div class="opts" id="tt12"><div class="opt" onclick="M('tt12',this,'A')" data-v="A"><div class="ol">A</div>that</div><div class="opt" onclick="M('tt12',this,'A')" data-v="B"><div class="ol">B</div>than</div></div><div class="fb" id="tt12-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">13</div>The transformation was rather a gradual process ___ a sudden collapse.</div>
+    <div class="opts" id="tt13"><div class="opt" onclick="M('tt13',this,'B')" data-v="A"><div class="ol">A</div>that</div><div class="opt" onclick="M('tt13',this,'B')" data-v="B"><div class="ol">B</div>than</div></div><div class="fb" id="tt13-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">14</div>The tribes ___ invaded Rome gradually integrated into its structures.</div>
+    <div class="opts" id="tt14"><div class="opt" onclick="M('tt14',this,'A')" data-v="A"><div class="ol">A</div>that</div><div class="opt" onclick="M('tt14',this,'A')" data-v="B"><div class="ol">B</div>than</div></div><div class="fb" id="tt14-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">15</div>The author maintains ___ corruption was the primary cause.</div>
+    <div class="opts" id="tt15"><div class="opt" onclick="M('tt15',this,'A')" data-v="A"><div class="ol">A</div>that</div><div class="opt" onclick="M('tt15',this,'A')" data-v="B"><div class="ol">B</div>than</div></div><div class="fb" id="tt15-fb"></div></div>
+  </div>
+</div>
+
+<!-- PASSIF -->
+<div class="section" id="section-passif">
+  <div class="card">
+    <div class="card-hdr"><span class="badge br">Passif</span><div><div class="card-title">Voix Passive — 12 questions</div><div class="card-sub">BE + participe passe — jamais BE + -ing</div></div></div>
+    <div class="rule">Passif = <strong>BE (conjugue) + PP</strong> &nbsp;|&nbsp; ✓ was discovered &nbsp;|&nbsp; ✓ has been shown &nbsp;|&nbsp; ✓ is being studied &nbsp;|&nbsp; ✗ was discovering</div>
+
+    <div class="q"><div class="ql"><div class="qn">1</div>Penicillin ___ by Fleming in 1928. (preterit passif)</div>
+    <input class="fill" id="pa1" placeholder="was discovered..."><div class="fb" id="pa1-fb"></div><div><button class="btnv" onclick="C('pa1','was discovered')">Verifier</button></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">2</div>It ___ that social media affects sleep.</div>
+    <div class="opts" id="pa2"><div class="opt" onclick="M('pa2',this,'C')" data-v="A"><div class="ol">A</div>have been shown</div><div class="opt" onclick="M('pa2',this,'C')" data-v="B"><div class="ol">B</div>is been shown</div><div class="opt" onclick="M('pa2',this,'C')" data-v="C"><div class="ol">C</div>has been shown</div><div class="opt" onclick="M('pa2',this,'C')" data-v="D"><div class="ol">D</div>was been shown</div></div><div class="fb" id="pa2-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">3</div>The results ___ by doctors next year. (futur passif)</div>
+    <input class="fill" id="pa3" placeholder="will be published..."><div class="fb" id="pa3-fb"></div><div><button class="btnv" onclick="C('pa3','will be published')">Verifier</button></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">4</div>The causes of Rome's fall ___ by historians for centuries.</div>
+    <div class="opts" id="pa4"><div class="opt" onclick="M('pa4',this,'C')" data-v="A"><div class="ol">A</div>are debating</div><div class="opt" onclick="M('pa4',this,'C')" data-v="B"><div class="ol">B</div>is debated</div><div class="opt" onclick="M('pa4',this,'C')" data-v="C"><div class="ol">C</div>have been debated</div><div class="opt" onclick="M('pa4',this,'C')" data-v="D"><div class="ol">D</div>were debating</div></div><div class="fb" id="pa4-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">5</div>Dark matter ___ currently by scientists. (present continu passif)</div>
+    <input class="fill" id="pa5" placeholder="is being studied..."><div class="fb" id="pa5-fb"></div><div><button class="btnv" onclick="C('pa5','is being studied')">Verifier</button></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">6</div>It ___ that the process began 15,000 years ago.</div>
+    <div class="opts" id="pa6"><div class="opt" onclick="M('pa6',this,'B')" data-v="A"><div class="ol">A</div>is argued</div><div class="opt" onclick="M('pa6',this,'B')" data-v="B"><div class="ol">B</div>is generally argued</div><div class="opt" onclick="M('pa6',this,'B')" data-v="C"><div class="ol">C</div>are argued</div><div class="opt" onclick="M('pa6',this,'B')" data-v="D"><div class="ol">D</div>arguing</div></div><div class="fb" id="pa6-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">7</div>New policies ___ by the government last year. (preterit passif)</div>
+    <div class="opts" id="pa7"><div class="opt" onclick="M('pa7',this,'B')" data-v="A"><div class="ol">A</div>were implementing</div><div class="opt" onclick="M('pa7',this,'B')" data-v="B"><div class="ol">B</div>were implemented</div><div class="opt" onclick="M('pa7',this,'B')" data-v="C"><div class="ol">C</div>have been implementing</div><div class="opt" onclick="M('pa7',this,'B')" data-v="D"><div class="ol">D</div>are implemented</div></div><div class="fb" id="pa7-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">8</div>Social media ___ to anxiety by multiple studies.</div>
+    <div class="opts" id="pa8"><div class="opt" onclick="M('pa8',this,'C')" data-v="A"><div class="ol">A</div>has linked</div><div class="opt" onclick="M('pa8',this,'C')" data-v="B"><div class="ol">B</div>is linking</div><div class="opt" onclick="M('pa8',this,'C')" data-v="C"><div class="ol">C</div>has been linked</div><div class="opt" onclick="M('pa8',this,'C')" data-v="D"><div class="ol">D</div>had linking</div></div><div class="fb" id="pa8-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">9</div>Without animal labour, farming ___ more slowly. (conditionnel type 3 passif)</div>
+    <div class="opts" id="pa9"><div class="opt" onclick="M('pa9',this,'B')" data-v="A"><div class="ol">A</div>would develop</div><div class="opt" onclick="M('pa9',this,'B')" data-v="B"><div class="ol">B</div>would have developed</div><div class="opt" onclick="M('pa9',this,'B')" data-v="C"><div class="ol">C</div>had developed</div><div class="opt" onclick="M('pa9',this,'B')" data-v="D"><div class="ol">D</div>will have developed</div></div><div class="fb" id="pa9-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">10</div>It can ___ that corruption played a significant role.</div>
+    <div class="opts" id="pa10"><div class="opt" onclick="M('pa10',this,'C')" data-v="A"><div class="ol">A</div>argued</div><div class="opt" onclick="M('pa10',this,'C')" data-v="B"><div class="ol">B</div>arguing</div><div class="opt" onclick="M('pa10',this,'C')" data-v="C"><div class="ol">C</div>be argued</div><div class="opt" onclick="M('pa10',this,'C')" data-v="D"><div class="ol">D</div>have argued</div></div><div class="fb" id="pa10-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">11</div>The vaccine ___ in 1955 and saved millions of lives.</div>
+    <div class="opts" id="pa11"><div class="opt" onclick="M('pa11',this,'A')" data-v="A"><div class="ol">A</div>was developed</div><div class="opt" onclick="M('pa11',this,'A')" data-v="B"><div class="ol">B</div>developed</div><div class="opt" onclick="M('pa11',this,'A')" data-v="C"><div class="ol">C</div>has been developed</div><div class="opt" onclick="M('pa11',this,'A')" data-v="D"><div class="ol">D</div>was developing</div></div><div class="fb" id="pa11-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">12</div>The theory ___ recently by a group of international researchers.</div>
+    <div class="opts" id="pa12"><div class="opt" onclick="M('pa12',this,'B')" data-v="A"><div class="ol">A</div>challenged</div><div class="opt" onclick="M('pa12',this,'B')" data-v="B"><div class="ol">B</div>has been challenged</div><div class="opt" onclick="M('pa12',this,'B')" data-v="C"><div class="ol">C</div>is challenging</div><div class="opt" onclick="M('pa12',this,'B')" data-v="D"><div class="ol">D</div>was challenging</div></div><div class="fb" id="pa12-fb"></div></div>
+  </div>
+</div>
+
+<!-- CONDITIONNEL -->
+<div class="section" id="section-cond">
+  <div class="card">
+    <div class="card-hdr"><span class="badge bgr">Conditionnel</span><div><div class="card-title">Conditionnel — 12 questions</div><div class="card-sub">Type 2 / Type 3 / Mixte — la structure qui fait passer au niveau C1</div></div></div>
+    <div class="rule"><strong>Type 2</strong> (hypothese presente) : If + preterit → would + base<br><strong>Type 3</strong> (hypothese passee) : If + had + PP → would have + PP<br><strong>Mixte</strong> : If + had + PP → would + base</div>
+
+    <div class="q"><div class="ql"><div class="qn">1</div>If the emperors ___ stronger, Rome would have survived. (type 3)</div>
+    <div class="opts" id="co1"><div class="opt" onclick="M('co1',this,'C')" data-v="A"><div class="ol">A</div>were</div><div class="opt" onclick="M('co1',this,'C')" data-v="B"><div class="ol">B</div>would have been</div><div class="opt" onclick="M('co1',this,'C')" data-v="C"><div class="ol">C</div>had been</div><div class="opt" onclick="M('co1',this,'C')" data-v="D"><div class="ol">D</div>have been</div></div><div class="fb" id="co1-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">2</div>Without antibiotics, thousands of people ___ every year. (type 3)</div>
+    <div class="opts" id="co2"><div class="opt" onclick="M('co2',this,'B')" data-v="A"><div class="ol">A</div>would die</div><div class="opt" onclick="M('co2',this,'B')" data-v="B"><div class="ol">B</div>would have died</div><div class="opt" onclick="M('co2',this,'B')" data-v="C"><div class="ol">C</div>had died</div><div class="opt" onclick="M('co2',this,'B')" data-v="D"><div class="ol">D</div>will die</div></div><div class="fb" id="co2-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">3</div>If social media ___, people would communicate differently. (type 2)</div>
+    <div class="opts" id="co3"><div class="opt" onclick="M('co3',this,'A')" data-v="A"><div class="ol">A</div>disappeared</div><div class="opt" onclick="M('co3',this,'A')" data-v="B"><div class="ol">B</div>had disappeared</div><div class="opt" onclick="M('co3',this,'A')" data-v="C"><div class="ol">C</div>disappears</div><div class="opt" onclick="M('co3',this,'A')" data-v="D"><div class="ol">D</div>will disappear</div></div><div class="fb" id="co3-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">4</div>If Fleming ___ the mould, penicillin would not have been discovered. (type 3)</div>
+    <div class="opts" id="co4"><div class="opt" onclick="M('co4',this,'B')" data-v="A"><div class="ol">A</div>didn't notice</div><div class="opt" onclick="M('co4',this,'B')" data-v="B"><div class="ol">B</div>had not noticed</div><div class="opt" onclick="M('co4',this,'B')" data-v="C"><div class="ol">C</div>would not notice</div><div class="opt" onclick="M('co4',this,'B')" data-v="D"><div class="ol">D</div>has not noticed</div></div><div class="fb" id="co4-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">5</div>Scientists ___ their results earlier if they had had more funding. (type 3)</div>
+    <input class="fill" id="co5" placeholder="would have published..."><div class="fb" id="co5-fb"></div><div><button class="btnv" onclick="C('co5','would have published','would have shared')">Verifier</button></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">6</div>If Rome ___ expanded so quickly, it would have defended its borders. (type 3)</div>
+    <div class="opts" id="co6"><div class="opt" onclick="M('co6',this,'B')" data-v="A"><div class="ol">A</div>didn't</div><div class="opt" onclick="M('co6',this,'B')" data-v="B"><div class="ol">B</div>had not</div><div class="opt" onclick="M('co6',this,'B')" data-v="C"><div class="ol">C</div>wouldn't have</div><div class="opt" onclick="M('co6',this,'B')" data-v="D"><div class="ol">D</div>hasn't</div></div><div class="fb" id="co6-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">7</div>If I ___ more time, I would study more. (type 2)</div>
+    <div class="opts" id="co7"><div class="opt" onclick="M('co7',this,'B')" data-v="A"><div class="ol">A</div>have</div><div class="opt" onclick="M('co7',this,'B')" data-v="B"><div class="ol">B</div>had</div><div class="opt" onclick="M('co7',this,'B')" data-v="C"><div class="ol">C</div>had had</div><div class="opt" onclick="M('co7',this,'B')" data-v="D"><div class="ol">D</div>would have</div></div><div class="fb" id="co7-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">8</div>If wolves ___ human settlements, domestication would not have begun. (type 3)</div>
+    <input class="fill" id="co8" placeholder="had not approached..."><div class="fb" id="co8-fb"></div><div><button class="btnv" onclick="C('co8','had not approached','had not come near','had not gone to')">Verifier</button></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">9</div>Rome ___ survived if its administrators had been more competent. (type 3)</div>
+    <div class="opts" id="co9"><div class="opt" onclick="M('co9',this,'B')" data-v="A"><div class="ol">A</div>would survive</div><div class="opt" onclick="M('co9',this,'B')" data-v="B"><div class="ol">B</div>would have survived</div><div class="opt" onclick="M('co9',this,'B')" data-v="C"><div class="ol">C</div>had survived</div><div class="opt" onclick="M('co9',this,'B')" data-v="D"><div class="ol">D</div>will survive</div></div><div class="fb" id="co9-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">10</div>If the emperors had been honest, Rome ___ today. (mixte — consequence presente)</div>
+    <div class="opts" id="co10"><div class="opt" onclick="M('co10',this,'A')" data-v="A"><div class="ol">A</div>might still exist</div><div class="opt" onclick="M('co10',this,'A')" data-v="B"><div class="ol">B</div>might have still existed</div><div class="opt" onclick="M('co10',this,'A')" data-v="C"><div class="ol">C</div>had still existed</div><div class="opt" onclick="M('co10',this,'A')" data-v="D"><div class="ol">D</div>would have existed</div></div><div class="fb" id="co10-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">11</div>Laquelle est la forme CORRECTE du conditionnel type 3 ?</div>
+    <div class="opts" id="co11"><div class="opt" onclick="M('co11',this,'C')" data-v="A"><div class="ol">A</div>If she worked harder, she would have succeeded.</div><div class="opt" onclick="M('co11',this,'C')" data-v="B"><div class="ol">B</div>If she had been worked harder, she would succeed.</div><div class="opt" onclick="M('co11',this,'C')" data-v="C"><div class="ol">C</div>If she had worked harder, she would have succeeded.</div><div class="opt" onclick="M('co11',this,'C')" data-v="D"><div class="ol">D</div>If she would work harder, she had succeeded.</div></div><div class="fb" id="co11-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">12</div>Had Rome ___ its military, it would have survived longer. (inversion formelle)</div>
+    <div class="opts" id="co12"><div class="opt" onclick="M('co12',this,'B')" data-v="A"><div class="ol">A</div>maintained</div><div class="opt" onclick="M('co12',this,'B')" data-v="B"><div class="ol">B</div>maintained — correct (Had + sujet + PP = If + sujet + had + PP)</div><div class="opt" onclick="M('co12',this,'B')" data-v="C"><div class="ol">C</div>would maintain</div><div class="opt" onclick="M('co12',this,'B')" data-v="D"><div class="ol">D</div>has maintained</div></div><div class="fb" id="co12-fb"></div></div>
+  </div>
+</div>
+
+<!-- ERREURS FR -->
+<div class="section" id="section-erreurs">
+  <div class="card">
+    <div class="card-hdr"><span class="badge ba">Erreurs FR</span><div><div class="card-title">Erreurs des Francophones — 15 questions</div><div class="card-sub">Clique sur le mot incorrect dans chaque phrase</div></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">1</div>Clique sur le mot incorrect :</div>
+    <div class="sent" id="ef1"><span class="ew" onclick="PE('ef1',this,'than')">The</span> <span class="ew" onclick="PE('ef1',this,'than')">text</span> <span class="ew" onclick="PE('ef1',this,'than')">argues</span> <span class="ew" onclick="PE('ef1',this,'than')">than</span> <span class="ew" onclick="PE('ef1',this,'than')">Rome</span> <span class="ew" onclick="PE('ef1',this,'than')">fell</span> <span class="ew" onclick="PE('ef1',this,'than')">gradually.</span></div>
+    <div class="fb" id="ef1-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">2</div>Clique sur le mot incorrect :</div>
+    <div class="sent" id="ef2"><span class="ew" onclick="PE('ef2',this,'have')">It</span> <span class="ew" onclick="PE('ef2',this,'have')">have</span> <span class="ew" onclick="PE('ef2',this,'have')">been</span> <span class="ew" onclick="PE('ef2',this,'have')">shown</span> <span class="ew" onclick="PE('ef2',this,'have')">that</span> <span class="ew" onclick="PE('ef2',this,'have')">social</span> <span class="ew" onclick="PE('ef2',this,'have')">media</span> <span class="ew" onclick="PE('ef2',this,'have')">affects</span> <span class="ew" onclick="PE('ef2',this,'have')">sleep.</span></div>
+    <div class="fb" id="ef2-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">3</div>Clique sur le mot incorrect :</div>
+    <div class="sent" id="ef3"><span class="ew" onclick="PE('ef3',this,'debating')">The</span> <span class="ew" onclick="PE('ef3',this,'debating')">causes</span> <span class="ew" onclick="PE('ef3',this,'debating')">are</span> <span class="ew" onclick="PE('ef3',this,'debating')">debating</span> <span class="ew" onclick="PE('ef3',this,'debating')">by</span> <span class="ew" onclick="PE('ef3',this,'debating')">historians.</span></div>
+    <div class="fb" id="ef3-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">4</div>Clique sur le mot incorrect :</div>
+    <div class="sent" id="ef4"><span class="ew" onclick="PE('ef4',this,'but')">Although</span> <span class="ew" onclick="PE('ef4',this,'but')">Rome</span> <span class="ew" onclick="PE('ef4',this,'but')">was</span> <span class="ew" onclick="PE('ef4',this,'but')">powerful,</span> <span class="ew" onclick="PE('ef4',this,'but')">but</span> <span class="ew" onclick="PE('ef4',this,'but')">it</span> <span class="ew" onclick="PE('ef4',this,'but')">eventually</span> <span class="ew" onclick="PE('ef4',this,'but')">fell.</span></div>
+    <div class="fb" id="ef4-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">5</div>Clique sur le mot incorrect :</div>
+    <div class="sent" id="ef5"><span class="ew" onclick="PE('ef5',this,'speaks')">She</span> <span class="ew" onclick="PE('ef5',this,'speaks')">can</span> <span class="ew" onclick="PE('ef5',this,'speaks')">speaks</span> <span class="ew" onclick="PE('ef5',this,'speaks')">three</span> <span class="ew" onclick="PE('ef5',this,'speaks')">languages</span> <span class="ew" onclick="PE('ef5',this,'speaks')">fluently.</span></div>
+    <div class="fb" id="ef5-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">6</div>Clique sur le mot incorrect :</div>
+    <div class="sent" id="ef6"><span class="ew" onclick="PE('ef6',this,'to')">I</span> <span class="ew" onclick="PE('ef6',this,'to')">arrived</span> <span class="ew" onclick="PE('ef6',this,'to')">to</span> <span class="ew" onclick="PE('ef6',this,'to')">Canada</span> <span class="ew" onclick="PE('ef6',this,'to')">in</span> <span class="ew" onclick="PE('ef6',this,'to')">2020.</span></div>
+    <div class="fb" id="ef6-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">7</div>Clique sur le mot incorrect :</div>
+    <div class="sent" id="ef7"><span class="ew" onclick="PE('ef7',this,'take')">My</span> <span class="ew" onclick="PE('ef7',this,'take')">mother</span> <span class="ew" onclick="PE('ef7',this,'take')">take</span> <span class="ew" onclick="PE('ef7',this,'take')">care</span> <span class="ew" onclick="PE('ef7',this,'take')">of</span> <span class="ew" onclick="PE('ef7',this,'take')">me</span> <span class="ew" onclick="PE('ef7',this,'take')">when</span> <span class="ew" onclick="PE('ef7',this,'take')">I</span> <span class="ew" onclick="PE('ef7',this,'take')">was</span> <span class="ew" onclick="PE('ef7',this,'take')">young.</span></div>
+    <div class="fb" id="ef7-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">8</div>Clique sur le mot incorrect :</div>
+    <div class="sent" id="ef8"><span class="ew" onclick="PE('ef8',this,'by')">I</span> <span class="ew" onclick="PE('ef8',this,'by')">am</span> <span class="ew" onclick="PE('ef8',this,'by')">interested</span> <span class="ew" onclick="PE('ef8',this,'by')">by</span> <span class="ew" onclick="PE('ef8',this,'by')">science</span> <span class="ew" onclick="PE('ef8',this,'by')">and</span> <span class="ew" onclick="PE('ef8',this,'by')">technology.</span></div>
+    <div class="fb" id="ef8-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">9</div>Clique sur le mot incorrect :</div>
+    <div class="sent" id="ef9"><span class="ew" onclick="PE('ef9',this,'process')">The</span> <span class="ew" onclick="PE('ef9',this,'process')">processus</span> <span class="ew" onclick="PE('ef9',this,'process')">of</span> <span class="ew" onclick="PE('ef9',this,'process')">domestication</span> <span class="ew" onclick="PE('ef9',this,'process')">took</span> <span class="ew" onclick="PE('ef9',this,'process')">thousands</span> <span class="ew" onclick="PE('ef9',this,'process')">of</span> <span class="ew" onclick="PE('ef9',this,'process')">years.</span></div>
+    <div class="fb" id="ef9-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">10</div>Clique sur le mot incorrect :</div>
+    <div class="sent" id="ef10"><span class="ew" onclick="PE('ef10',this,'therefore')">The</span> <span class="ew" onclick="PE('ef10',this,'therefore')">evidence</span> <span class="ew" onclick="PE('ef10',this,'therefore')">is</span> <span class="ew" onclick="PE('ef10',this,'therefore')">limited;</span> <span class="ew" onclick="PE('ef10',this,'therefore')">therefor,</span> <span class="ew" onclick="PE('ef10',this,'therefore')">scholars</span> <span class="ew" onclick="PE('ef10',this,'therefore')">remain</span> <span class="ew" onclick="PE('ef10',this,'therefore')">cautious.</span></div>
+    <div class="fb" id="ef10-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">11</div>Clique sur le mot incorrect :</div>
+    <div class="sent" id="ef11"><span class="ew" onclick="PE('ef11',this,'more easy')">The</span> <span class="ew" onclick="PE('ef11',this,'more easy')">TOEFL</span> <span class="ew" onclick="PE('ef11',this,'more easy')">is</span> <span class="ew" onclick="PE('ef11',this,'more easy')">more easy</span> <span class="ew" onclick="PE('ef11',this,'more easy')">when</span> <span class="ew" onclick="PE('ef11',this,'more easy')">you</span> <span class="ew" onclick="PE('ef11',this,'more easy')">know</span> <span class="ew" onclick="PE('ef11',this,'more easy')">the</span> <span class="ew" onclick="PE('ef11',this,'more easy')">strategies.</span></div>
+    <div class="fb" id="ef11-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">12</div>Clique sur le mot incorrect :</div>
+    <div class="sent" id="ef12"><span class="ew" onclick="PE('ef12',this,'for exemple')">For</span> <span class="ew" onclick="PE('ef12',this,'for exemple')">exemple,</span> <span class="ew" onclick="PE('ef12',this,'for exemple')">Rome</span> <span class="ew" onclick="PE('ef12',this,'for exemple')">built</span> <span class="ew" onclick="PE('ef12',this,'for exemple')">an</span> <span class="ew" onclick="PE('ef12',this,'for exemple')">extensive</span> <span class="ew" onclick="PE('ef12',this,'for exemple')">road</span> <span class="ew" onclick="PE('ef12',this,'for exemple')">network.</span></div>
+    <div class="fb" id="ef12-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">13</div>Clique sur le mot incorrect :</div>
+    <div class="sent" id="ef13"><span class="ew" onclick="PE('ef13',this,'with other')">Scientists</span> <span class="ew" onclick="PE('ef13',this,'with other')">collaborated</span> <span class="ew" onclick="PE('ef13',this,'with other')">with</span> <span class="ew" onclick="PE('ef13',this,'with other')">other</span> <span class="ew" onclick="PE('ef13',this,'with other')">researchers</span> <span class="ew" onclick="PE('ef13',this,'with other')">from</span> <span class="ew" onclick="PE('ef13',this,'with other')">around</span> <span class="ew" onclick="PE('ef13',this,'with other')">the</span> <span class="ew" onclick="PE('ef13',this,'with other')">world.</span></div>
+    <div class="fb" id="ef13-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">14</div>Clique sur le mot incorrect :</div>
+    <div class="sent" id="ef14"><span class="ew" onclick="PE('ef14',this,'mays')">The</span> <span class="ew" onclick="PE('ef14',this,'mays')">decline</span> <span class="ew" onclick="PE('ef14',this,'mays')">mays</span> <span class="ew" onclick="PE('ef14',this,'mays')">have</span> <span class="ew" onclick="PE('ef14',this,'mays')">been</span> <span class="ew" onclick="PE('ef14',this,'mays')">gradual</span> <span class="ew" onclick="PE('ef14',this,'mays')">rather</span> <span class="ew" onclick="PE('ef14',this,'mays')">than</span> <span class="ew" onclick="PE('ef14',this,'mays')">sudden.</span></div>
+    <div class="fb" id="ef14-fb"></div></div>
+
+    <div class="q"><div class="ql"><div class="qn">15</div>Clique sur le mot incorrect :</div>
+    <div class="sent" id="ef15"><span class="ew" onclick="PE('ef15',this,'it have')">Research</span> <span class="ew" onclick="PE('ef15',this,'it have')">proves</span> <span class="ew" onclick="PE('ef15',this,'it have')">it</span> <span class="ew" onclick="PE('ef15',this,'it have')">have</span> <span class="ew" onclick="PE('ef15',this,'it have')">happened</span> <span class="ew" onclick="PE('ef15',this,'it have')">before</span> <span class="ew" onclick="PE('ef15',this,'it have')">in</span> <span class="ew" onclick="PE('ef15',this,'it have')">history.</span></div>
+    <div class="fb" id="ef15-fb"></div></div>
+  </div>
+</div>
+
+<!-- QUIZ MIXTE -->
+<div class="section" id="section-mixte">
+  <div class="card">
+    <div class="card-hdr"><span class="badge br">Quiz Mixte</span><div><div class="card-title">Quiz Mixte — 15 questions aleatoires</div><div class="card-sub">Toutes les regles melangees — conditions reelles TOEFL</div></div></div>
+    <div id="mixte-container"></div>
+    <button class="btnv" onclick="buildMixte()" style="display:block;margin:0 auto;">&#8635; Nouveau quiz</button>
+  </div>
+</div>
+
+<!-- SCORE -->
+<div class="section" id="section-score">
+  <div class="score-big">
+    <div class="sb-n" id="sbn">0<span>/0</span></div>
+    <div style="font-size:12px;color:rgba(255,255,255,.35);margin-top:4px;margin-bottom:16px;">questions repondues correctement</div>
+    <div class="sb-g">
+      <div class="sb-i"><div class="sb-in" id="sb-c">0</div><div class="sb-il">Correctes</div></div>
+      <div class="sb-i"><div class="sb-in" id="sb-w">0</div><div class="sb-il">Fausses</div></div>
+      <div class="sb-i"><div class="sb-in" id="sb-p">0%</div><div class="sb-il">Score</div></div>
+      <div class="sb-i"><div class="sb-in" id="sb-t">0</div><div class="sb-il">Total</div></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-title" style="margin-bottom:10px;">&#127775; Tes priorites</div>
+    <div id="prio" style="font-size:13px;line-height:1.9;color:var(--gray);">Complete des exercices pour voir tes priorites.</div>
+  </div>
+</div>
+
+
+<!-- PROGRESSION -->
+<div class="section" id="section-progress">
+  <div class="card">
+    <div class="card-hdr"><span class="badge bgr">Progression</span><div><div class="card-title">Mon suivi quotidien</div><div class="card-sub">Entre ton score chaque jour — objectif 115/120 le 30 juin</div></div></div>
+
+    <!-- SAISIE -->
+    <div style="background:var(--ivory);border-radius:10px;padding:16px;margin-bottom:16px;">
+      <div style="font-size:12px;font-weight:600;color:var(--navy);margin-bottom:12px;">&#128197; Ajouter les scores d'aujourd'hui</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px;">
+        <div>
+          <label style="font-size:10px;color:var(--gray);text-transform:uppercase;letter-spacing:.4px;display:block;margin-bottom:4px;">Date</label>
+          <input type="date" id="pg-date" style="width:100%;border:2px solid var(--border);border-radius:7px;padding:7px 10px;font-family:'DM Sans',sans-serif;font-size:12px;outline:none;">
+        </div>
+        <div>
+          <label style="font-size:10px;color:var(--gray);text-transform:uppercase;letter-spacing:.4px;display:block;margin-bottom:4px;">Score grammaire /100</label>
+          <input type="number" id="pg-gram" min="0" max="100" placeholder="Ex: 78" style="width:100%;border:2px solid var(--border);border-radius:7px;padding:7px 10px;font-family:'DM Mono',monospace;font-size:14px;font-weight:600;outline:none;text-align:center;">
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:10px;">
+        <div>
+          <label style="font-size:10px;color:#1d6fdc;text-transform:uppercase;letter-spacing:.3px;display:block;margin-bottom:4px;">Reading /30</label>
+          <input type="number" id="pg-r" min="0" max="30" placeholder="0-30" style="width:100%;border:2px solid #bfdbfe;border-radius:7px;padding:7px 6px;font-family:'DM Mono',monospace;font-size:13px;font-weight:600;outline:none;text-align:center;">
+        </div>
+        <div>
+          <label style="font-size:10px;color:#0d7377;text-transform:uppercase;letter-spacing:.3px;display:block;margin-bottom:4px;">Listening /30</label>
+          <input type="number" id="pg-l" min="0" max="30" placeholder="0-30" style="width:100%;border:2px solid #99f6e4;border-radius:7px;padding:7px 6px;font-family:'DM Mono',monospace;font-size:13px;font-weight:600;outline:none;text-align:center;">
+        </div>
+        <div>
+          <label style="font-size:10px;color:#5b21b6;text-transform:uppercase;letter-spacing:.3px;display:block;margin-bottom:4px;">Speaking /30</label>
+          <input type="number" id="pg-s" min="0" max="30" placeholder="0-30" style="width:100%;border:2px solid #ddd6fe;border-radius:7px;padding:7px 6px;font-family:'DM Mono',monospace;font-size:13px;font-weight:600;outline:none;text-align:center;">
+        </div>
+        <div>
+          <label style="font-size:10px;color:#b45309;text-transform:uppercase;letter-spacing:.3px;display:block;margin-bottom:4px;">Writing /30</label>
+          <input type="number" id="pg-w" min="0" max="30" placeholder="0-30" style="width:100%;border:2px solid #fde68a;border-radius:7px;padding:7px 6px;font-family:'DM Mono',monospace;font-size:13px;font-weight:600;outline:none;text-align:center;">
+        </div>
+      </div>
+      <div style="margin-bottom:10px;">
+        <label style="font-size:10px;color:var(--gray);text-transform:uppercase;letter-spacing:.4px;display:block;margin-bottom:4px;">Note du jour (optionnel)</label>
+        <input type="text" id="pg-note" placeholder="Ex: Bien compris that/than, encore des erreurs sur les articles..." style="width:100%;border:2px solid var(--border);border-radius:7px;padding:7px 10px;font-family:'DM Sans',sans-serif;font-size:12px;outline:none;">
+      </div>
+      <button onclick="pgSave()" style="padding:8px 20px;background:var(--navy);color:white;border:none;border-radius:100px;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:500;cursor:pointer;">&#10003; Sauvegarder</button>
+      <span id="pg-ok" style="display:none;margin-left:10px;font-size:12px;color:var(--green);">&#10003; Sauvegarde !</span>
+    </div>
+
+    <!-- SCORE DU JOUR -->
+    <div style="background:var(--navy);border-radius:10px;padding:18px;text-align:center;margin-bottom:16px;position:relative;overflow:hidden;">
+      <div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0%,rgba(29,111,220,.2),transparent 65%);"></div>
+      <div style="font-size:10px;color:rgba(255,255,255,.35);text-transform:uppercase;letter-spacing:.5px;margin-bottom:4px;position:relative;">Score total estime</div>
+      <div style="font-family:'Playfair Display',serif;font-size:52px;font-weight:900;color:white;line-height:1;position:relative;" id="pg-total">0<span style="font-size:22px;color:rgba(255,255,255,.3);">/120</span></div>
+      <div style="font-size:12px;margin-top:6px;position:relative;" id="pg-comment"></div>
+      <div style="display:flex;gap:8px;justify-content:center;margin-top:14px;flex-wrap:wrap;position:relative;">
+        <span style="font-size:11px;background:#dbeafe;color:#1d4ed8;border-radius:100px;padding:3px 10px;" id="pg-lr">R: -</span>
+        <span style="font-size:11px;background:#ccfbf1;color:#0d7377;border-radius:100px;padding:3px 10px;" id="pg-ll">L: -</span>
+        <span style="font-size:11px;background:#ede9fe;color:#5b21b6;border-radius:100px;padding:3px 10px;" id="pg-ls">S: -</span>
+        <span style="font-size:11px;background:#fef3c7;color:#b45309;border-radius:100px;padding:3px 10px;" id="pg-lw">W: -</span>
+      </div>
+      <div style="height:5px;background:rgba(255,255,255,.08);border-radius:100px;margin-top:12px;overflow:hidden;position:relative;">
+        <div style="height:100%;background:linear-gradient(90deg,#3b82f6,var(--gold-l));border-radius:100px;transition:width .5s;" id="pg-bar" style="width:0%"></div>
+      </div>
+      <div style="display:flex;justify-content:space-between;font-size:9px;color:rgba(255,255,255,.2);margin-top:4px;position:relative;">
+        <span>0</span><span>60</span><span style="color:var(--gold-l);">105</span><span style="color:#4ade80;">115</span><span>120</span>
+      </div>
+    </div>
+
+    <!-- GRAPHIQUE -->
+    <div style="margin-bottom:16px;">
+      <div style="font-size:12px;font-weight:600;color:var(--navy);margin-bottom:10px;">&#128200; Courbe de progression</div>
+      <canvas id="pg-chart" height="160" style="width:100%;background:white;border:1px solid var(--border);border-radius:8px;"></canvas>
+      <div style="display:flex;gap:12px;justify-content:center;margin-top:8px;flex-wrap:wrap;">
+        <span style="font-size:10px;display:flex;align-items:center;gap:4px;color:var(--gray);"><span style="width:16px;height:3px;background:#3b82f6;display:inline-block;border-radius:2px;"></span>Total /120</span>
+        <span style="font-size:10px;display:flex;align-items:center;gap:4px;color:var(--gray);"><span style="width:16px;height:3px;background:#f59e0b;display:inline-block;border-radius:2px;border-top:2px dashed #f59e0b;"></span>Objectif 115</span>
+      </div>
+    </div>
+
+    <!-- HISTORIQUE -->
+    <div>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+        <div style="font-size:12px;font-weight:600;color:var(--navy);">&#128202; Historique</div>
+        <button onclick="pgClear()" style="font-size:10px;color:var(--gray);background:none;border:1px solid var(--border);border-radius:100px;padding:3px 10px;cursor:pointer;">Effacer</button>
+      </div>
+      <div id="pg-history"></div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<style>
+.ew{cursor:pointer;padding:2px 3px;border-radius:3px;transition:background .1s;display:inline;}
+.ew:hover{background:var(--amber-l);}
+.ew.pok{background:var(--red-l);border-bottom:2px solid var(--red);color:var(--red);font-weight:600;}
+.ew.pko{background:var(--green-l);border-bottom:2px solid var(--green);}
+</style>
+
+<script>
+
+// ══ PROGRESSION ══
+function pgSave(){
+  var date=document.getElementById("pg-date").value;
+  var r=parseInt(document.getElementById("pg-r").value)||0;
+  var l=parseInt(document.getElementById("pg-l").value)||0;
+  var s=parseInt(document.getElementById("pg-s").value)||0;
+  var w=parseInt(document.getElementById("pg-w").value)||0;
+  var gram=parseInt(document.getElementById("pg-gram").value)||0;
+  var note=document.getElementById("pg-note").value;
+  if(!date){alert("Choisis une date !");return;}
+  var entry={date:date,r:r,l:l,s:s,w:w,gram:gram,note:note,total:r+l+s+w};
+  var hist=JSON.parse(localStorage.getItem("toefl_prog")||"[]");
+  var idx=hist.findIndex(function(e){return e.date===date;});
+  if(idx>-1)hist[idx]=entry;else hist.push(entry);
+  hist.sort(function(a,b){return a.date.localeCompare(b.date);});
+  localStorage.setItem("toefl_prog",JSON.stringify(hist));
+  var ok=document.getElementById("pg-ok");
+  ok.style.display="inline";
+  setTimeout(function(){ok.style.display="none";},2000);
+  pgRender();
+}
+
+function pgRender(){
+  var hist=JSON.parse(localStorage.getItem("toefl_prog")||"[]");
+  if(hist.length>0){
+    var last=hist[hist.length-1];
+    var t=last.r+last.l+last.s+last.w;
+    document.getElementById("pg-total").innerHTML=t+"<span style=\"font-size:22px;color:rgba(255,255,255,.3);\">/120</span>";
+    document.getElementById("pg-bar").style.width=Math.round(t/120*100)+"%";
+    document.getElementById("pg-lr").textContent="R: "+last.r+"/30";
+    document.getElementById("pg-ll").textContent="L: "+last.l+"/30";
+    document.getElementById("pg-ls").textContent="S: "+last.s+"/30";
+    document.getElementById("pg-lw").textContent="W: "+last.w+"/30";
+    var comment="";
+    if(t>=115)comment="<span style=\"color:#4ade80;\">&#127775; OBJECTIF 115 ATTEINT !</span>";
+    else if(t>=105)comment="<span style=\"color:var(--gold-l);\">&#128293; Harvard Summer accessible !</span>";
+    else if(t>=90)comment="<span style=\"color:rgba(255,255,255,.6);\">&#128640; C1 confirme — continue !</span>";
+    else comment="<span style=\"color:rgba(255,255,255,.4);\">&#128170; En progression — chaque jour compte</span>";
+    document.getElementById("pg-comment").innerHTML=comment;
+  }
+  // Graphique
+  pgDrawChart(hist);
+  // Historique
+  var list=document.getElementById("pg-history");
+  if(hist.length===0){list.innerHTML="<div style=\"text-align:center;color:var(--gray);font-size:12px;padding:16px;\">Aucun score — ajoute ton premier score !</div>";return;}
+  var html="";
+  hist.slice().reverse().forEach(function(e){
+    var t=e.r+e.l+e.s+e.w;
+    var col=t>=115?"#15803d":t>=105?"var(--gold)":"var(--blue)";
+    html+="<div style=\"border:1px solid var(--border);border-radius:8px;margin-bottom:7px;background:white;overflow:hidden;\">";
+    html+="<div style=\"display:flex;align-items:center;gap:10px;padding:10px 12px;\">";
+    html+="<div style=\"font-size:10px;color:var(--gray);min-width:76px;font-family:DM Mono,monospace;\">"+e.date+"</div>";
+    html+="<div style=\"flex:1;display:flex;gap:5px;flex-wrap:wrap;\">";
+    html+="<span style=\"font-size:10px;background:#dbeafe;color:#1d4ed8;border-radius:100px;padding:1px 7px;\">R:"+e.r+"</span>";
+    html+="<span style=\"font-size:10px;background:#ccfbf1;color:#0d7377;border-radius:100px;padding:1px 7px;\">L:"+e.l+"</span>";
+    html+="<span style=\"font-size:10px;background:#ede9fe;color:#5b21b6;border-radius:100px;padding:1px 7px;\">S:"+e.s+"</span>";
+    html+="<span style=\"font-size:10px;background:#fef3c7;color:#b45309;border-radius:100px;padding:1px 7px;\">W:"+e.w+"</span>";
+    if(e.gram)html+="<span style=\"font-size:10px;background:var(--green-l);color:var(--green);border-radius:100px;padding:1px 7px;\">Gram:"+e.gram+"%</span>";
+    html+="</div>";
+    html+="<div style=\"font-family:Playfair Display,serif;font-size:1.2rem;font-weight:700;color:"+col+";min-width:38px;text-align:right;\">"+t+"</div>";
+    html+="</div>";
+    if(e.note)html+="<div style=\"font-size:10px;color:var(--gray);padding:2px 12px 8px;font-style:italic;\">"+e.note+"</div>";
+    html+="</div>";
+  });
+  list.innerHTML=html;
+}
+
+function pgDrawChart(hist){
+  var canvas=document.getElementById("pg-chart");
+  if(!canvas)return;
+  var ctx=canvas.getContext("2d");
+  var W=canvas.offsetWidth||640;
+  canvas.width=W*2;canvas.height=320;
+  ctx.scale(2,2);
+  var w=W,h=160;
+  ctx.clearRect(0,0,w,h);
+  // Grid
+  ctx.strokeStyle="#e2e8f0";ctx.lineWidth=.5;
+  [0,30,60,90,105,115,120].forEach(function(v){
+    var y=h-10-(v/120*(h-20));
+    ctx.beginPath();ctx.moveTo(40,y);ctx.lineTo(w-10,y);
+    if(v===115){ctx.strokeStyle="rgba(74,222,128,.4)";ctx.lineWidth=1;}
+    else if(v===105){ctx.strokeStyle="rgba(200,146,42,.3)";ctx.lineWidth=1;}
+    else{ctx.strokeStyle="#e2e8f0";ctx.lineWidth=.5;}
+    ctx.stroke();
+    ctx.fillStyle="#94a3b8";ctx.font="9px DM Sans";ctx.fillText(v,4,y+3);
+  });
+  if(hist.length===0){
+    ctx.fillStyle="#94a3b8";ctx.font="11px DM Sans";ctx.textAlign="center";
+    ctx.fillText("Ajoute tes scores pour voir la courbe",w/2,h/2);
+    return;
+  }
+  // Line
+  var pts=hist.map(function(e,i){
+    return{x:40+(i/(Math.max(hist.length-1,1)))*(w-55),y:h-10-(e.total/120*(h-20))};
+  });
+  // Fill
+  ctx.beginPath();ctx.moveTo(pts[0].x,h-10);
+  pts.forEach(function(p){ctx.lineTo(p.x,p.y);});
+  ctx.lineTo(pts[pts.length-1].x,h-10);ctx.closePath();
+  ctx.fillStyle="rgba(59,130,246,.08)";ctx.fill();
+  // Line
+  ctx.beginPath();ctx.strokeStyle="#3b82f6";ctx.lineWidth=2;ctx.lineJoin="round";
+  pts.forEach(function(p,i){i===0?ctx.moveTo(p.x,p.y):ctx.lineTo(p.x,p.y);});
+  ctx.stroke();
+  // Points
+  pts.forEach(function(p,i){
+    var t=hist[i].total;
+    var col=t>=115?"#15803d":t>=105?"#c8922a":"#3b82f6";
+    ctx.beginPath();ctx.arc(p.x,p.y,4,0,Math.PI*2);
+    ctx.fillStyle=col;ctx.fill();
+    ctx.fillStyle="#1e293b";ctx.font="bold 9px DM Sans";ctx.textAlign="center";
+    ctx.fillText(t,p.x,p.y-7);
+    // Date label
+    var d=hist[i].date.slice(5);
+    ctx.fillStyle="#94a3b8";ctx.font="8px DM Sans";
+    ctx.fillText(d,p.x,h);
+  });
+}
+
+function pgClear(){
+  if(confirm("Effacer tout l'historique ?")){localStorage.removeItem("toefl_prog");pgRender();}
+}
+
+// Init date
+var td=new Date();
+var di=document.getElementById("pg-date");
+if(di){di.value=td.getFullYear()+"-"+String(td.getMonth()+1).padStart(2,"0")+"-"+String(td.getDate()).padStart(2,"0");}
+pgRender();
+
+var correct=0,wrong=0,total=0,answered={};
+
+var FB={
+  sv1:"CAUSES = pluriel → ARE. Piege : 'fall' est proche mais pas le sujet.",
+  sv2:"SOCIAL MEDIA = singulier → HAS. Toujours has avec social media.",
+  sv3:"RESULTS = pluriel → SUGGEST (sans s). Sujet = 'results', pas 'study'.",
+  sv4:"EACH = singulier → HAS. Each, every, neither = toujours singulier.",
+  sv5:"IT = singulier → HAS. Jamais 'it have'.",
+  sv6:"EVERY = singulier → HAS.",
+  sv7:"THE NUMBER = singulier → HAS. (vs 'a number of' = pluriel)",
+  sv8:"RESEARCHERS AND HISTORIANS = pluriel → AGREE.",
+  sv9:"NEITHER... NOR: accord avec le sujet le plus proche (lecturer) → PROVIDES.",
+  sv10:"EVIDENCE = singulier → INDICATES.",
+  sv11:"A NUMBER OF = pluriel → HAVE.",
+  sv12:"DATA = pluriel → SHOWS. (data est pluriel en anglais academique)",
+  sv13:"IMPACT = singulier → IS.",
+  sv14:"EITHER... OR: accord avec le sujet le plus proche (text) → IS.",
+  sv15:"THE MAJORITY OF HISTORIANS = pluriel → BELIEVE.",
+  tv1:"PRETERIT: discovered — 1928 = date precise = preterit.",
+  tv2:"PRESENT PERFECT: have studied — for + encore maintenant.",
+  tv3:"PRETERIT: fell — 476 AD = date precise.",
+  tv4:"PRESENT SIMPLE: argues — il dit ca maintenant = present simple.",
+  tv5:"PLUS-QUE-PARFAIT: had weakened — avant une autre action passee.",
+  tv6:"PRESENT PERFECT: has shown — resultat visible maintenant.",
+  tv7:"PRETERIT: took — when I was young = contexte passe.",
+  tv8:"PRETERIT: visited — last year = passe termine.",
+  tv9:"PRESENT PERFECT: have debated — for centuries + toujours en cours.",
+  tv10:"PQP: had been — conditionnel type 3 = if + had + adjectif.",
+  tv11:"PRESENT PERFECT: has saved — since = depuis = present perfect.",
+  tv12:"PRETERIT: began — 15,000 years ago = passe.",
+  tv13:"PRESENT SIMPLE: presents — le texte dit ca en ce moment.",
+  tv14:"PRETERIT: existed / died — contexte passe general.",
+  tv15:"PRESENT PERFECT: have made — since = present perfect.",
+  ar1:"AN engineer — 'engineer' commence par 'e' (voyelle) → AN.",
+  ar2:"THE discovery — decouverte specifique deja connue → THE.",
+  ar3:"AN inspiring — 'inspiring' commence par 'i' (voyelle) → AN.",
+  ar4:"THE mountains — element geographique specifique → THE.",
+  ar5:"Ø social media (general) / THE mental health (specifique) → Ø / THE.",
+  ar6:"AN outstanding (voyelle 'o') / Ø science (nom abstrait general).",
+  ar7:"THE fall / THE Roman Empire / THE 3rd century — tout specifique → THE.",
+  ar8:"A scientist / A university — non specifique, consonne → A.",
+  ar9:"A remarkable / THE history — non specifique → A / specifique → THE.",
+  ar10:"A university / AN excellent — non specifique / voyelle 'e'.",
+  ar11:"THE wolves — loups specifiques (ceux qui approchaient) → THE.",
+  ar12:"A career / Ø medicine — non specifique / nom abstrait.",
+  ar13:"THE sun (unique) / A star (non specifique) / THE centre (specifique).",
+  ar14:"Ø English / Ø French — langues = jamais d'article.",
+  ar15:"THE information (specifique) / IS (information = singulier indenom.).",
+  pr1:"Arrived IN Canada — pays → in. Jamais 'arrived to'.",
+  pr2:"Interested IN — toujours in avec interested.",
+  pr3:"Good AT — competence → at.",
+  pr4:"Depends ON — toujours on avec depends.",
+  pr5:"Graduated FROM — toujours from avec graduated.",
+  pr6:"Based ON — toujours on avec based.",
+  pr7:"By accident (expression figee) / in 1928 (annee → in).",
+  pr8:"Impact ON — toujours on avec impact.",
+  pr9:"Responsible FOR — toujours for avec responsible.",
+  pr10:"Consistent WITH — toujours with avec consistent.",
+  pr11:"Proud OF — toujours of avec proud.",
+  pr12:"Different FROM — en anglais britannique academique : different from.",
+  pr13:"Working ON — travailler sur quelque chose → on.",
+  pr14:"Focuses ON — toujours on avec focus/focuses.",
+  pr15:"Resulted FROM — toujours from avec result/resulted.",
+  tt1:"THAT — apres argues (verbe de rapport).",
+  tt2:"THAN — apres more gradual (comparatif).",
+  tt3:"THAT — apres has been shown.",
+  tt4:"THAN — apres larger (comparatif).",
+  tt5:"THAT — apres suggest (verbe de rapport).",
+  tt6:"THAN — apres faster (comparatif).",
+  tt7:"THAT — apres it is evident.",
+  tt8:"THAN — apres less violent (comparatif).",
+  tt9:"THAT — apres indicates (verbe de rapport).",
+  tt10:"THAN — apres more effective (comparatif).",
+  tt11:"THAT — apres contends (verbe de rapport).",
+  tt12:"THAT — so...THAT (tellement...que).",
+  tt13:"THAN — rather a process THAN a collapse (plutot que).",
+  tt14:"THAT — pronom relatif (les tribus qui ont envahi).",
+  tt15:"THAT — apres maintains (verbe de rapport).",
+  pa1:"WAS DISCOVERED — preterit passif = was + PP.",
+  pa2:"HAS BEEN SHOWN — it = singulier = has. Present perfect passif.",
+  pa3:"WILL BE PUBLISHED — futur passif = will + be + PP.",
+  pa4:"HAVE BEEN DEBATED — for centuries + pluriel = have been + PP.",
+  pa5:"IS BEING STUDIED — present continu passif = is being + PP.",
+  pa6:"IS GENERALLY ARGUED — present simple passif + adverbe.",
+  pa7:"WERE IMPLEMENTED — preterit passif = were + PP.",
+  pa8:"HAS BEEN LINKED — present perfect passif = has been + PP.",
+  pa9:"WOULD HAVE DEVELOPED — conditionnel type 3 actif.",
+  pa10:"BE ARGUED — modal passif = modal + be + PP.",
+  pa11:"WAS DEVELOPED — preterit passif = was + PP (date 1955).",
+  pa12:"HAS BEEN CHALLENGED — recently + present perfect passif.",
+  co1:"HAD BEEN — type 3 : if + had + adjectif = had been.",
+  co2:"WOULD HAVE DIED — type 3 : would + have + PP.",
+  co3:"DISAPPEARED — type 2 : if + preterit → would + base.",
+  co4:"HAD NOT NOTICED — type 3 : if + had + PP.",
+  co5:"WOULD HAVE PUBLISHED — type 3 : would + have + PP.",
+  co6:"HAD NOT — type 3 : if + had not + PP.",
+  co7:"HAD — type 2 : if + preterit. (if I had = si j'avais)",
+  co8:"HAD NOT APPROACHED — type 3 : if + had + PP.",
+  co9:"WOULD HAVE SURVIVED — type 3 : would + have + PP.",
+  co10:"MIGHT STILL EXIST — mixte : consequence presente → would/might + base.",
+  co11:"C — If + had + PP → would have + PP. Forme correcte du type 3.",
+  co12:"MAINTAINED — Had + PP = forme d'inversion = If the emperors had maintained.",
+  ef1:"THAN → THAT. Apres argues = conjonction that.",
+  ef2:"HAVE → HAS. It = singulier = has.",
+  ef3:"DEBATING → DEBATED. Passif = be + PP, jamais be + -ing.",
+  ef4:"BUT a supprimer. Although + but = erreur classique.",
+  ef5:"SPEAKS → SPEAK. Modal + base verbale, jamais de s.",
+  ef6:"TO → IN. Arrived in Canada — pays = in.",
+  ef7:"TAKE → TOOK. Passe (when I was young) = preterit.",
+  ef8:"BY → IN. Interested in — toujours in.",
+  ef9:"PROCESSUS → PROCESS. Faux ami francophone.",
+  ef10:"THEREFOR → THEREFORE. Orthographe : therefore avec e final.",
+  ef11:"MORE EASY → EASIER. Adjectif court = comparatif en -er.",
+  ef12:"EXEMPLE → EXAMPLE. Orthographe : for example.",
+  ef13:"WITH OTHER → WITH OTHERS. Others = toujours pluriel.",
+  ef14:"MAYS → MAY. Modal invariable — jamais de s.",
+  ef15:"IT HAVE → IT HAS. It = singulier = has."
+};
+
+function upd(){
+  var pct=total>0?Math.round(correct/total*100):0;
+  document.getElementById("cc").textContent=correct;
+  document.getElementById("wc").textContent=wrong;
+  document.getElementById("sc").textContent=pct+"%";
+  document.getElementById("tc").textContent=total;
+  document.getElementById("pb").style.width=pct+"%";
+  document.getElementById("sb-c").textContent=correct;
+  document.getElementById("sb-w").textContent=wrong;
+  document.getElementById("sb-p").textContent=pct+"%";
+  document.getElementById("sb-t").textContent=total;
+  document.getElementById("sbn").innerHTML=correct+"<span>/"+total+"</span>";
+}
+
+function M(qid,el,cv){
+  if(answered[qid])return;
+  var chosen=el.getAttribute("data-v");
+  var opts=document.querySelectorAll("#"+qid+" .opt");
+  opts.forEach(function(o){o.style.pointerEvents="none";if(o.getAttribute("data-v")===cv)o.classList.add("correct");});
+  var ok=chosen===cv;
+  if(!ok)el.classList.add("wrong");else el.classList.add("correct");
+  showFB(qid,ok);
+  answered[qid]=true;
+  if(ok)correct++;else wrong++;
+  total++;upd();
+}
+
+function C(qid){
+  if(answered[qid])return;
+  var inp=document.getElementById(qid);
+  var val=inp.value.toLowerCase().trim().replace(/[.,!?]/g,"");
+  var ok=false;
+  for(var i=1;i<arguments.length;i++){if(val.includes(arguments[i].toLowerCase()))ok=true;}
+  inp.classList.add(ok?"ok":"ko");
+  showFB(qid,ok);
+  answered[qid]=true;
+  if(ok)correct++;else wrong++;
+  total++;upd();
+}
+
+function showFB(qid,ok){
+  var fb=document.getElementById(qid+"-fb");if(!fb)return;
+  fb.className="fb show "+(ok?"ok":"ko");
+  fb.innerHTML=(ok?"&#10003; Correct ! ":"&#10007; Pas tout a fait. ")+(FB[qid]||"");
+}
+
+function PE(sid,el,cw){
+  if(answered[sid])return;
+  var words=document.querySelectorAll("#"+sid+" .ew");
+  words.forEach(function(w){w.style.pointerEvents="none";});
+  var clicked=el.textContent.replace(/[.,!?;]/g,"").toLowerCase().trim();
+  var ok=clicked===cw.toLowerCase();
+  el.classList.add(ok?"pok":"pko");
+  if(!ok){words.forEach(function(w){if(w.textContent.replace(/[.,!?;]/g,"").toLowerCase().trim()===cw.toLowerCase())w.classList.add("pok");});}
+  var fb=document.getElementById(sid+"-fb");
+  fb.className="fb show "+(ok?"ok":"ko");
+  fb.innerHTML=(ok?"&#10003; Correct ! ":"&#10007; La bonne reponse est <strong>"+cw+"</strong>. ")+(FB[sid]||"");
+  answered[sid]=true;
+  if(ok)correct++;else wrong++;
+  total++;upd();
+}
+
+function S(name,btn){
+  document.querySelectorAll(".section").forEach(function(s){s.classList.remove("active");});
+  document.querySelectorAll(".tab").forEach(function(t){t.classList.remove("active");});
+  document.getElementById("section-"+name).classList.add("active");
+  if(btn)btn.classList.add("active");
+  if(name==="score")updatePrio();
+}
+
+function updatePrio(){
+  var pct=total>0?Math.round(correct/total*100):0;
+  var p=document.getElementById("prio");
+  if(total<5){p.innerHTML="Complete au moins 5 questions pour voir tes priorites.";return;}
+  var html="<strong>Priorites basees sur tes erreurs :</strong><br><br>";
+  html+="&#128308; <strong>Accord S/V :</strong> social media = HAS / the causes = ARE / each = HAS / it = HAS<br>";
+  html+="&#128308; <strong>Temps verbaux :</strong> last year/ago → preterit &nbsp;|&nbsp; for/since → present perfect<br>";
+  html+="&#128308; <strong>Articles :</strong> voyelle (a,e,i,o,u) → AN &nbsp;|&nbsp; specifique → THE &nbsp;|&nbsp; general → Ø<br>";
+  html+="&#128308; <strong>Prepositions :</strong> interested IN / arrived IN / good AT / depends ON<br>";
+  html+="&#128308; <strong>That/Than :</strong> verbe de rapport → THAT &nbsp;|&nbsp; comparatif → THAN<br>";
+  html+="<br>Score actuel : <strong style='color:var(--navy);'>"+pct+"%</strong> ("+correct+" / "+total+" questions)";
+  if(pct>=90)html+="<br><br>&#127775; <strong>Excellent !</strong> Tu es proche du 115.";
+  else if(pct>=75)html+="<br><br>&#128293; <strong>Bon progres.</strong> Refais les sections ou tu rates le plus.";
+  else html+="<br><br>&#128170; <strong>Continue.</strong> Revois les regles en haut de chaque section.";
+  p.innerHTML=html;
+}
+
+// QUIZ MIXTE
+var mixtePool=[
+  {q:"Social media ___ a huge impact on society.",opts:["have","has","are having","had"],cv:"B",fb:"SOCIAL MEDIA = singulier → HAS."},
+  {q:"I arrived ___ France last summer.",opts:["to","at","in","on"],cv:"C",fb:"Pays → IN. Arrived in France."},
+  {q:"The text argues ___ Rome fell gradually.",opts:["than","that","which","what"],cv:"B",fb:"Verbe de rapport → THAT."},
+  {q:"Research ___ that the decline was slow.",opts:["showed","has shown","show","had shown"],cv:"B",fb:"Resultat visible maintenant → PRESENT PERFECT."},
+  {q:"Rome was larger ___ any previous empire.",opts:["that","than","which","as"],cv:"B",fb:"Comparatif → THAN."},
+  {q:"I am interested ___ science.",opts:["by","for","in","at"],cv:"C",fb:"Interested IN — toujours in."},
+  {q:"Penicillin ___ by Fleming in 1928.",opts:["is discovered","was discovered","has been discovered","discovered"],cv:"B",fb:"Date precise = preterit passif = WAS DISCOVERED."},
+  {q:"If the emperors ___ stronger, Rome would have survived.",opts:["were","would have been","had been","have been"],cv:"C",fb:"Type 3 : If + HAD + adjectif."},
+  {q:"She is ___ inspiring scientist.",opts:["a","an","the","Ø"],cv:"B",fb:"'Inspiring' commence par 'i' (voyelle) → AN."},
+  {q:"It ___ been argued that corruption was the main cause.",opts:["have","has","had","having"],cv:"B",fb:"It = singulier → HAS."},
+  {q:"I studied in Paris ___ two years.",opts:["since","during","for","from"],cv:"C",fb:"Duree → FOR. (since = depuis un moment precis)"},
+  {q:"The results of the experiment ___ clearly.",opts:["shows","show","is showing","has shown"],cv:"B",fb:"THE RESULTS = pluriel → SHOW (sans s)."},
+  {q:"Without animal labour, farming ___ more slowly.",opts:["would develop","would have developed","had developed","will have developed"],cv:"B",fb:"Type 3 sans condition exprimee → WOULD HAVE + PP."},
+  {q:"Scholars suggest ___ wolves initiated domestication.",opts:["than","that","which","how"],cv:"B",fb:"Verbe de rapport → THAT."},
+  {q:"The study is based ___ new evidence.",opts:["in","at","from","on"],cv:"D",fb:"Based ON — toujours on."},
+];
+var mixteAnswered={};
+function buildMixte(){
+  mixteAnswered={};
+  var pool=mixtePool.slice().sort(function(){return Math.random()-.5;}).slice(0,10);
+  var html="";
+  pool.forEach(function(q,i){
+    var qid="mx"+i;
+    var opts=q.opts.slice().sort(function(){return Math.random()-.5;});
+    var letters=["A","B","C","D"];
+    var correctOpt=q.opts[q.cv.charCodeAt(0)-65];
+    html+="<div class='q'><div class='ql'><div class='qn'>"+(i+1)+"</div>"+q.q+"</div><div class='opts' id='"+qid+"'>";
+    opts.forEach(function(o,j){
+      html+="<div class='opt' onclick=\"mxMcq('"+qid+"',this,'"+correctOpt+"','"+q.fb+"')\" data-v=\""+o+"\"><div class='ol'>"+letters[j]+"</div>"+o+"</div>";
+    });
+    html+="</div><div class='fb' id='"+qid+"-fb'></div></div>";
+  });
+  document.getElementById("mixte-container").innerHTML=html;
+}
+function mxMcq(qid,el,cv,fbtext){
+  if(mixteAnswered[qid])return;
+  var chosen=el.getAttribute("data-v");
+  var opts=document.querySelectorAll("#"+qid+" .opt");
+  opts.forEach(function(o){o.style.pointerEvents="none";if(o.getAttribute("data-v")===cv)o.classList.add("correct");});
+  var ok=chosen===cv;
+  if(!ok)el.classList.add("wrong");else el.classList.add("correct");
+  var fb=document.getElementById(qid+"-fb");
+  fb.className="fb show "+(ok?"ok":"ko");
+  fb.innerHTML=(ok?"&#10003; Correct ! ":"&#10007; Bonne reponse : <strong>"+cv+"</strong>. ")+fbtext;
+  mixteAnswered[qid]=true;
+  if(ok)correct++;else wrong++;
+  total++;upd();
+}
+buildMixte();
+</script>
+</body>
+</html>
